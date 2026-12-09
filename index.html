@@ -1,0 +1,350 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LEFT (OUT) — FOMO Archive</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+
+
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.11.3/p5.min.js"></script>
+  <script src="sketch.js"></script>
+</head>
+<body>
+
+  <header id="siteHeader" class="site-header">
+    <nav class="nav-left">
+      <a href="#home" data-page="home">Home</a><span>/</span><a href="#archive" data-page="archive">Archive</a><span>/</span><a href="#about" data-page="about">About</a>
+    </nav>
+
+    <a href="#home" class="header-logo">LEFT (OUT)</a>
+
+    <button id="submitNav" class="submit-link">
+      Submit story→
+    </button>
+  </header>
+
+  <main>
+
+    <!-- HOME -->
+    <section id="homeView" class="view home-view active">
+      <div id="hero" class="hero">
+
+        <video class="hero-video" autoplay muted loop playsinline>
+          <source src="background.mp4" type="video/mp4">
+        </video>
+
+        <h1 class="hero-title">
+          <span>LEFT</span>
+          <span>(OUT)</span>
+        </h1>
+        
+
+
+
+        <div class="hero-intro">
+          <div class="blur-box intro-head">
+            An archive of what we missed and what we assumed
+          </div>
+
+          <div class="blur-box intro-body">
+             Everything is close, so nothing is close. Does seeing everything make absence more painful?
+          </div>
+        </div>
+
+        <div class="hero-buttons">
+          <button id="exploreButton" class="blur-box hero-button">
+            FOMO stories ↗
+          </button>
+
+          <button id="shareButton" class="blur-box hero-button">
+            Shadowbook index ↗
+          </button>
+        </div>
+
+        <button id="scrollCue" class="scroll-cue" aria-label="Scroll down">
+          <span></span>
+        </button>
+      </div>
+
+      <section id="recentSection" class="recent-section">
+        <h2>Recently uploaded</h2>
+        <div id="recentGrid" class="story-grid home-grid"></div>
+
+        <button id="seeAllButton" class="see-all">
+          Explore the full archive ↗
+        </button>
+      </section>
+    </section>
+
+    <!-- ARCHIVE -->
+    <section id="archiveView" class="view archive-view">
+
+      <div class="archive-controls">
+        <div class="category-wrap" id="categoryWrap">
+          <div id="categoryMenu" class="category-menu" hidden>
+            <button data-category="belonging">belonging</button>
+            <button data-category="comparison">comparison</button>
+            <button data-category="visibility">visibility</button>
+            <button data-category="others">others</button>
+            <button data-category="all">all stories</button>
+          </div>
+
+          <button id="categoryToggle" class="filter-button">
+            categories
+          </button>
+        </div>
+
+        <button id="recentFilter" class="filter-button">
+          recently added
+        </button>
+
+        <button id="randomFilter" class="filter-button">
+          random
+        </button>
+
+        <input id="searchInput" class="search-input"
+               type="search" placeholder="search by keyword">
+      </div>
+
+      <p id="resultsInfo" class="results-info"></p>
+
+      <div id="archiveGrid" class="story-grid archive-grid"></div>
+
+      <div class="load-area">
+        <button id="loadMoreButton" class="blur-box load-button">
+          Load more
+        </button>
+      </div>
+    </section>
+
+    <!-- SHADOWBOOK INDEX -->
+    <section id="indexView" class="view index-view">
+      <header class="si-heading">
+        <div>
+          <h1 class="si-title">Shadowbook index</h1>
+        </div>
+      </header>
+      <p class="si-intro">Select a category to explore quotes from Shadowbook and the FOMO stories they connect to.</p>
+      <div id="siCategoryGrid" class="si-categories"></div>
+      <section id="siList" class="si-list" aria-live="polite"></section>
+      <footer class="si-index-footer">
+        <span>Selected quotes from <em>Shadowbook: Writing Through the Digital</em> — Miriam Rasch</span>
+        <button id="siExploreArchive" class="si-footer-link" type="button">Explore archive ↗</button>
+      </footer>
+    </section>
+
+    <!-- STORY DETAIL -->
+    <section id="detailView" class="view detail-view">
+
+      <button id="backToArchive" class="back-button">
+        &lt; back to the archive
+      </button>
+
+      <div class="detail-heading">
+        <div class="detail-heading-copy">
+          <h1 id="detailTitle">I was not at the party last night.</h1>
+          <div class="detail-meta">
+            <span id="detailCategory" class="blur-pill purple-pill">belonging</span>
+            <span id="detailDate" class="blur-pill">10 Nov 2026</span>
+          </div>
+        </div>
+        <div class="detail-shadowbook-slot" id="detailShadowbookSlot">
+          <div class="detail-shadowbook-quote" id="detailShadowbookQuote">
+            <div class="detail-shadowbook-line" aria-hidden="true"></div>
+            <div class="detail-shadowbook-copy">
+              <div class="detail-shadowbook-kicker">&lt;Shadowbook&gt; lens</div>
+              <p class="detail-shadowbook-text" id="detailShadowbookText"></p>
+              <button class="detail-shadowbook-link" id="detailShadowbookLink" type="button">READ THE FULL CHAPTER ↗</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="detail-layout">
+        <div class="board-column">
+          
+<div class="story-deck-tabs">
+  <button
+    id="deckCriticalButton"
+    class="deck-tab active"
+    type="button"
+  >
+    Critical Perspective
+  </button>
+
+  <button
+    id="deckOriginalButton"
+    class="deck-tab"
+    type="button"
+  >
+    Original Story
+  </button>
+</div>
+
+          <div id="fragmentBoard" class="fragment-board">
+
+            <div id="baseFragments" class="fragment-layer"></div>
+
+            <div id="criticalFragments"
+                 class="fragment-layer critical-fragments"
+                 hidden></div>
+          </div>
+
+          <p class="detail-footnote">
+            CRITICAL MODE IS AN INTERPRETIVE LENS.
+            Questions and &lt;Shadowbook&gt; references
+            are curated material to question, not a truth detector.
+          </p>
+        </div>
+
+        <aside class="detail-sidebar">
+          <div id="modePanel" class="side-panel mode-panel">
+
+            <label class="switch">
+              <input id="criticalToggle" type="checkbox">
+              <span class="switch-track">
+                <span class="switch-knob"></span>
+              </span>
+            </label>
+
+            <h2>Critical mode</h2>
+            <p>
+              Turn on the critical light to reveal
+              questions to your FOMO experience.
+              It is not a truth detector.
+            </p>
+          </div>
+
+          <div class="side-panel factor-panel">
+            <h3>VISIBLE FACTORS</h3>
+            <div id="factorControls"></div>
+            <p id="factorHelp">
+              Hide or reveal types of fragments using the checkboxes.
+            </p>
+          </div>
+
+          <button id="detailSubmit" class="sidebar-submit">
+            Submit your FOMO as well
+          </button>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="aboutView" class="view about-view">
+      <p class="eyebrow">ABOUT THE PROJECT</p>
+
+      <h1>An archive of what we missed and what we assumed.</h1>
+
+      <div class="about-copy">
+        <p>
+          <u>1. Project Theme </u> <br>
+Starting from the concept of FOMO (Fear of Missing Out), which emerged from my reading of Shadowbook, my project functions as a tool that encourages people to examine their own narratives through a critical lens and question whether the stories they have constructed are actually true.
+          </p>
+
+         <p>
+<u>2. Concept </u> <br>
+I chose this theme because we often experience emotional discomfort not only because of what we missed, but also because of what we imagine happened without us. I wanted to address people who experience FOMO and encourage them to question their own interpretations rather than accept them as absolute truths.
+      </p>
+
+        <p>
+ <u>3. Research </u> <br> 
+Starting from Shadowbook, I explored FOMO, existentialist philosophy, and the relationship between perception and reality. As an artistic reference, Sophie Calle's Take Care of Yourself demonstrates how a single personal experience can be interpreted through multiple perspectives. Her approach relates directly to my exploration of how alternative interpretations can challenge the narratives we construct and believe to be true.
+</p>
+        <p>
+<u>4. Development</u> <br> 
+I experimented with interactive storytelling, soundscapes, fragmented narratives, and different perspectives. Through multiple iterations and feedback, I developed my initial FOMO simulator into a participatory digital archive with a Critical Mode that reveals alternative interpretations.
+I also explored printed media as a way to bring the digital experience into everyday physical spaces.
+</p>
+        <p>
+<u>5. Final Outcome</u> <br>
+My final outcome is a cross-media publication consisting of an interactive website, flyers, and stickers.
+While the website allows visitors to explore stories of FOMO, discover alternative perspectives, and contribute their own experiences, the flyers and stickers create unexpected encounters in everyday life. They invite people to reflect on their own experiences and serve as entry points to the digital archive.
+By presenting multiple interpretations of the same FOMO experience, the project encourages visitors to distinguish between what actually happened and what they assumed happened. Rather than offering a solution to FOMO, it invites them to question whether their emotional responses are based on facts or on narratives they have constructed themselves.
+</p>
+        
+
+        
+
+        <button id="aboutExplore" class="blur-box about-cta">
+          Explore stories ↗
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <!-- SUBMIT POPUP -->
+  <div id="submitModal" class="modal-backdrop" hidden>
+    <section class="submit-modal blur-box" role="dialog" aria-modal="true">
+      <button id="closeSubmit" class="modal-close">×</button>
+      <p class="eyebrow">ADD TO THE ARCHIVE</p>
+      <h2>Share your FOMO.</h2>
+      <p>Your story can be uncertain, unfinished, or contradictory.</p>
+
+      <form id="submitForm">
+        <label for="storyTitleInput">What happened?</label>
+        <input id="storyTitleInput" required maxlength="90"
+               placeholder="I saw everyone together without me...">
+
+        <label for="storyCategoryInput">Category</label>
+        <select id="storyCategoryInput">
+          <option value="belonging">belonging</option>
+          <option value="comparison">comparison</option>
+          <option value="visibility">visibility</option>
+          <option value="others">others</option>
+        </select>
+
+        <label for="storyTextInput">Tell us your story</label>
+        <textarea id="storyTextInput" required rows="5"
+          placeholder="What did you see? What did you imagine?"></textarea>
+
+        <p class="form-note">
+          It is completely anonymous and it is only curated by the website owner.
+        </p>
+
+        <button class="form-submit" type="submit">
+          Submit the story ↗
+        </button>
+      </form>
+    </section>
+  </div>
+
+  <!-- SHADOWBOOK POPUP -->
+  <div id="readingModal" class="modal-backdrop reading-backdrop" hidden>
+    <section class="reading-modal" role="dialog" aria-modal="true">
+      <button id="closeReading" class="modal-close">×</button>
+
+      <h2 id="readingTitle">
+        &lt;Shadowbook&gt; A Small Organic Banana:
+        Phonophilia in 12 Scenes
+      </h2>
+
+      <div id="readingContent" class="reading-columns"></div>
+
+      <div class="reading-footer">
+        <button id="readingPrev">← PREVIOUS</button>
+        <span id="readingPage">1/4</span>
+        <button id="readingNext">NEXT PAGE →</button>
+      </div>
+    </section>
+  </div>
+
+  <!-- SHADOWBOOK INDEX / CONNECTED STORIES -->
+  <div id="siStoryPicker" data-open="false" aria-hidden="true">
+    <div class="si-picker-panel" role="dialog" aria-modal="true" aria-label="Connected archive stories">
+      <button class="si-picker-close" type="button" aria-label="Close">×</button>
+      <div class="si-picker-label">SHADOWBOOK / RELATED STORIES</div>
+      <p class="si-picker-quote"></p>
+      <p class="si-picker-sub">Choose an archive to continue reading.</p>
+      <div id="siPickerList"></div>
+    </div>
+  </div>
+
+</body>
+</html>
