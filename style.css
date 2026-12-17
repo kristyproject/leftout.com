@@ -672,10 +672,9 @@ a {
   height: 840px;
   overflow: hidden;
 
-  border: 3px solid rgba(117,116,122,0.8);
+  border: 2px solid rgba(117, 116, 122, 0.45);
   border-radius: 10px;
   box-shadow: var(--blur-border);
-
   
 
   background:
@@ -700,9 +699,9 @@ a {
 
 .fragment-board.is-critical {
   background: #191919;
-  border: 3px solid rgba(117,116,122,0.8);
+  border: 2px solid rgba(117, 116, 122, 0.45);
   border-radius: 10px;
-box-shadow: var(--blur-border);
+  box-shadow: var(--blur-border);
 }
 
 .fragment-layer {
@@ -2226,3 +2225,28 @@ background-repeat: no-repeat; color:#111; text-align:left; transition: backgroun
       #detailView .detail-shadowbook-quote { transition: none; }
     }
   
+
+/* =====================================
+   SHADOWBOOK INDEX — RESPONSIVE NAV
+===================================== */
+
+/* Desktop: show full name only */
+.nav-left .desktop-index {
+  display: inline !important;
+}
+
+.nav-left .mobile-index {
+  display: none !important;
+}
+
+/* Tablet and mobile: show short name */
+@media (max-width: 1300px) {
+  .nav-left .desktop-index {
+    display: none !important;
+  }
+
+  .nav-left .mobile-index {
+    display: inline !important;
+  }
+}
+

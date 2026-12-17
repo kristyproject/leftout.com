@@ -130,7 +130,7 @@ const STORY_LENSES = [
       "Would I still feel behind if I could not see their progress?"
     ],
     e: "My life does not need to follow someone else's timeline.",
-    s: "A performance-oriented society turns personal development into something publicly measurable."
+    s: "We live in a performance society wherein you design your identity and play different roles in different contexts."
   },
 
   // STORY 03
@@ -141,7 +141,7 @@ const STORY_LENSES = [
       "Can belonging exist without constant attention?"
     ],
     e: "Physical presence and emotional belonging are not necessarily the same.",
-    s: "Being connected does not guarantee that we feel close to one another."
+    s: "The camera ensures a view of the self from the outside, which is the impossible view and the affirming view."
   },
 
   // STORY 04
@@ -152,7 +152,7 @@ const STORY_LENSES = [
       "Did the photograph change my memory of that evening?"
     ],
     e: "Uncertainty is not evidence of rejection.",
-    s: "An image does not contain all the relationships and decisions surrounding an event."
+    s: "I am a friend to forget about."
   },
 
   // STORY 05
@@ -163,7 +163,7 @@ const STORY_LENSES = [
       "Would being there necessarily have made me happier?"
     ],
     e: "I can care about my friends without participating in every moment.",
-    s: "The visibility of others can produce the feeling that participation should never end."
+    s: "Proximity won’t let friendships bloom automatically, just like proximity isn’t a guarantee for or against rivalry."
   },
 
   // STORY 06
@@ -174,7 +174,7 @@ const STORY_LENSES = [
       "Is the feeling of falling behind based on actual circumstances?"
     ],
     e: "A meaningful life is not identical to a successful public image.",
-    s: "The demand to improve ourselves can turn everyday existence into continuous self-evaluation."
+    s: "The friends don’t update along but are left behind."
   },
 
   // STORY 07
@@ -185,7 +185,7 @@ const STORY_LENSES = [
       "Why do I treat a different timeline as a failure?"
     ],
     e: "Difference is not proof of deficiency.",
-    s: "Comparison becomes powerful when diverse experiences are reduced to a single scale."
+    s: "I’m just not able to demetricate myself."
   },
 
   // STORY 08
@@ -196,7 +196,7 @@ const STORY_LENSES = [
       "Could I ask instead of silently constructing an explanation?"
     ],
     e: "Other people's actions do not automatically determine my identity.",
-    s: "Immediate access to social information may encourage us to react before we understand."
+    s: "Digital closeness allows us to witness lives we are not part of. Does seeing everything make absence more painful?"
   },
 
   // STORY 09
@@ -207,7 +207,7 @@ const STORY_LENSES = [
       "Am I confusing privacy with rejection?"
     ],
     e: "I do not need access to every space in order to belong.",
-    s: "Digital communication makes some relationships visible while leaving others hidden."
+    s: "Everything is close, so nothing is close."
   },
 
   // STORY 10
@@ -218,7 +218,7 @@ const STORY_LENSES = [
       "Would my goals change without an audience?"
     ],
     e: "I can define accomplishment through my own choices.",
-    s: "When success becomes a public performance, private satisfaction may become secondary."
+    s: "I’m just not able to demetricate myself."
   },
 
   // STORY 11
@@ -229,7 +229,7 @@ const STORY_LENSES = [
       "Could I have experienced the same moment differently?"
     ],
     e: "Feeling unseen does not mean I have no significance.",
-    s: "Visibility and recognition are different experiences."
+    s: "The camera ensures a view of the self from the outside, which is the impossible view and the affirming view."
   },
 
   // STORY 12
@@ -240,7 +240,7 @@ const STORY_LENSES = [
       "Would I interpret it differently if I felt secure?"
     ],
     e: "My emotional response is real, but my interpretation can remain open.",
-    s: "Continuous access to other people's moments can intensify the imagined meaning of absence."
+    s: "The algorithmic ordering of the feed as you see it when you’re logged in puts your friends in order all the time."
   },
 
   // STORY 13
@@ -251,7 +251,7 @@ const STORY_LENSES = [
       "Would I judge my life differently without social media?"
     ],
     e: "An ordinary life can still be meaningful.",
-    s: "Digital platforms encourage the presentation of exceptional moments."
+    s: "I’m absent. My chat function is turned off by default"
   },
 
   // STORY 14
@@ -262,7 +262,7 @@ const STORY_LENSES = [
       "Can growth happen without visible achievement?"
     ],
     e: "There is no single correct schedule for becoming myself.",
-    s: "Social expectations can transform time into a measure of productivity."
+    s: "We live in a performance society wherein you design your identity and play different roles in different contexts."
   },
 
   // STORY 15
@@ -273,7 +273,7 @@ const STORY_LENSES = [
       "Can I distinguish loneliness from being unwanted?"
     ],
     e: "I can acknowledge loneliness without defining myself through it.",
-    s: "Social interaction does not necessarily produce genuine attention."
+    s: "Everything is close, so nothing is close."
   },
 
   // STORY 16
@@ -284,7 +284,7 @@ const STORY_LENSES = [
       "Can I recognize a life beyond productivity?"
     ],
     e: "My value does not have to be earned through constant achievement.",
-    s: "Performance culture encourages endless self-improvement."
+    s: "You are supposed to conform to society’s expectations out of free will."
   },
 
   // STORY 17
@@ -295,7 +295,7 @@ const STORY_LENSES = [
       "Can groups exist without rejecting outsiders?"
     ],
     e: "I am more than the spaces to which I have access.",
-    s: "Online groups create visible boundaries that make inclusion appear measurable."
+    s: "There is no quest anymore, no fear of the other not knowing who you are, no absence."
   },
 
   // STORY 18
@@ -306,7 +306,7 @@ const STORY_LENSES = [
       "Can I enjoy an evening without comparing it?"
     ],
     e: "Choosing not to participate is also an exercise of freedom.",
-    s: "The pressure to experience everything can make voluntary absence feel like deprivation."
+    s: "The daydream is repetitive like a gif."
   },
 
   // STORY 19
@@ -317,7 +317,7 @@ const STORY_LENSES = [
       "Am I comparing a curated archive to everyday reality?"
     ],
     e: "What remains unseen can be just as real as what is displayed.",
-    s: "Digital archives present selected moments that may be mistaken for complete lives."
+    s: "The algorithmic ordering of the feed as you see it when you’re logged in puts your friends in order all the time."
   },
 
   // STORY 20
@@ -328,7 +328,7 @@ const STORY_LENSES = [
       "What alternative explanations could exist?"
     ],
     e: "I can seek clarification without making rejection my starting assumption.",
-    s: "Partial information can create an impression of certainty."
+    s: "A friend is someone whom you want to treat as a friend. Don't you think so?"
   },
 
   // STORY 21
@@ -339,7 +339,7 @@ const STORY_LENSES = [
       "Could I acknowledge envy without condemning myself?"
     ],
     e: "Another person's success does not determine my possibilities.",
-    s: "Competition can transform another person's achievement into evidence of inadequacy."
+    s: "The friends don’t update along but are left behind."
   },
 
   // STORY 22
@@ -350,7 +350,7 @@ const STORY_LENSES = [
       "Can contradictory feelings coexist?"
     ],
     e: "I can want recognition without wanting participation.",
-    s: "Endless possibilities can make every choice seem accompanied by loss."
+    s: "The daydream is repetitive like a gif."
   },
 
   // STORY 23
@@ -361,7 +361,7 @@ const STORY_LENSES = [
       "Could this be discussed instead of silently interpreted?"
     ],
     e: "I can respond to uncertainty through dialogue.",
-    s: "Stories circulate beyond the moments they describe."
+    s: "A friend is someone whom you want to treat as a friend, that’s about all one can say about it."
   },
 
   // STORY 24
@@ -372,7 +372,7 @@ const STORY_LENSES = [
       "What would genuine attention look like?"
     ],
     e: "My existence is not dependent on being continuously noticed.",
-    s: "Visibility is not equivalent to care."
+    s: "Being seen will change the way you behave, and maybe that’s all that can be said about it."
   }
 
 ];
@@ -410,36 +410,30 @@ const SHADOWBOOK_CONTENT = {
   story01: {
     pages: [
       {
-  leftTitle: "33333ictitious Smartphone Essay on Friendship",
+  leftTitle: "40: A Fictitious Smartphone Essay on Friendship",
 
-  left: `I’ve heard say that ‘tHELLO TEST 123updates, but no friendship updates.’ I didn’t immediately understand whether it referred to status updates put on Facebook or updates in your actual status – your salary and your prestige and everything that tags along: the social circles you move in, jokes you make, what you eat, where you go out – that leave your friends hanging. The friends don’t update along but are left behind. Update into obsolescence. 
-
-
-
-
-
-
-`,
+  left: `This other sort of status update can just as well be regarded as a friend update. People need to be tagged in pictures, a little box circumscribing their faces. On Twitter: the reply, the favorite, the retweet.
+   
+  Everyone’s promoted. 
+   You, you, and you! 
+   
+  The less often you are invited to join, the faster you run behind in the game of rankings, without mercy you float downwards, to that unholy place that no-one ever reaches in their scrollings, or even further, into the bottomless pit from  `,
 
 
-  right: `‘Sorry, drinks are calling.’Maybe there’s no difference. If a status is updated ‘in real life’, you can see it doing the same on the social networks: the meter starts to count, first a few are added, then handfuls, dozens, hundreds at once. In this violence of the masses the old friendships are rendered invisible, they will always succumb to those with greater status.This other sort of status update can just as well be regarded as a friend update.`
+  right: `where no update is ever called up to parade on the feeds of the network. You’re parading alright, but only in front of the mirror and behind the mirror there is no-one left.
+
+  Worst of all is demotion. You’ve been hidden, muted, ignored, given the silent treatment, like could happen in the school yard. Unlike was the case there, online there’s no one to notice. Demotion is invisible. It makes the humiliation a lonely thing (yes, that is possible), solely those who are not-updated-anymore feel that they’re left behind by the happy crew. `
       },
 
       {
-        left: ` People need to be tagged in pictures, a little box circumscribing their faces. On Twitter: the reply, the favorite, the retweet.
-
-       Everyone’s promoted. You, you, and you! 
-       
-     The less often you are invited to join, the faster you run behind in the game of rankings, without mercy you float downwards, to that unholy place that no-one ever reaches in their scrollings, or even further, into the bottomless pit from where no update is ever called up to parade on the feeds of the network.  
+        left: `  Only the bots call for them still. 
        `,
 
-        right: `QUESTION 03
+        right: `I recount my friends: on Facebook 489, on Twitter 1465, on Instagram 74. 
+        
+The magical line of 2000 (well over 10x150) has been crossed. Although those last two categories technically aren’t friends, but followers. In real life it’s still 40. 
 
-What part of this story exists only in my imagination?
-
-EXISTENTIAL REFLECTION
-
-An event I did not attend cannot define the value of my existence.`
+5+10+25.`
       }
     ]
   },
@@ -451,26 +445,51 @@ An event I did not attend cannot define the value of my existence.`
 
   story02: {
     pages: [
-      {
-        left: `A performance-oriented society turns personal development into something publicly measurable.
+      { leftTitle: "THE POST-DIGITAL CONDITION",
+        left: `Almost two hundred years after Demons, it has become doctrine to find, be and stay true to yourself. No one really knows how this is accomplished, however. After all you are also expected to continually rise above yourself and reinvent yourself, again and again. We live in a performance society wherein you design your identity and play different roles in different contexts. Context collapse looms, as you act a role that doesn’t match your public at that particular moment, when for instance a photo of you partying surfaces on your boss’s timeline.
+      `,
 
-We begin to understand our own lives through comparison with the lives of others.`,
+        right: `And if you can’t manage to act out the performance meticulously, like a magic trick, it’s your own fault, you are obviously incompetent. Being one’s own person so that no one will believe it? I would rather adopt the role of someone else, in the hope that someone, anyone, will believe that it is me.
+In Sheila Heti’s novel How Should a Person Be? the main character, Sheila, laments: ‘You can admire anyone for being themselves. It’s hard not to, when everyone’s so good at it.
 
-        right: `When achievement becomes visible, progress can begin to resemble a competition.
-
-Whose standards are we pursuing?
-
-What does moving forward actually mean?`
+There’s one exception, one person who is not good at being themselves: Sheila herself. `      
       },
-
       {
-        left: `Who decides what moving forward means?
+        left: `Of course, we all think this: as I follow a shadow that vaguely resembles myself, people around me seem to sail through life with envious ease. How do they manage it? How do they stay themselves without any problems, while I have no idea who my own person is?
+To answer the question set forth in the title of the novel, Sheila turns to the people around her: friends, boyfriends, artists, career coaches, therapists. She transcribes emails, records conversations, flips through the pages of books and makes an attempt to write. Who she is, how and what she should be, be it hairdresser, queen of blowjobs, playwright, wife or recreational drug user, she does not know.
+`,
+        right:  ` Adopting a role for yourself, like Pyotr put it, may on reflection be an adequate description of modern life. What is the self, after all? Nobody really knows. Self-help gurus claim it is becoming and manifold and at the same time it exists in its authentic form; it is both dependent and ideally autonomous. 
+        You can never completely coincide with the self, never grasp it completely, but you can at least try to stay close to it. The self is a useful illusion – one talks about it as if it exists, and that’s really all one can say about it.
+By extension, this applies to the rest of reality too. `
+      },
+      {
+       left: ` Reality is reclining out of focus, it hides behind stories, images, interpretations, make-believe and perversion. ‘Reality’ is only one of the many contexts (and a boring one at that) in a world which is saturated with photos, videos, sounds, music, whispered, shouted and written words, language and signs, links, screens, buttons, interactive installations, acceleration and amnesia. In the post-digital condition it seems the world and reality irreversibly drift apart.
+       `,
+       right: `‘Post-digital’ doesn’t mean that the digital era is behind us. The concept heralds a new phase wherein the digital has become self-evident, hardly distinct from the ‘non-digital’. The digital turn has been accomplished, there’s no way back. You’ll just have to put up with it, just like you live with the neutrinos that rage, billions per second, through the material body which is yours.
+      
+       In the post-digital, reality has also become difficult to recognize, just like the self. At the same time, it can’t be avoided either. `
+      },
+      {
+        left:`  It seems we are obsessed with reality, but before everything, the (social) media are already there, making an act of it, a story, an anecdote. In a comment on the Dutch poetry blog ooteoote, poet Maarten van der Graaff wrote the following reaction in a discussion that arose around one of his poems: ‘Even if I resist, the world in which I exist invades my language, even with only a slight cough, and that world, next to so many other and far worse things, can be mundane and exhibitionistic (...) This is no joke to me, nor some trendy influence, it is a phenomenon that drives me to despair sometimes.’
+         `,
+        right: `The world will always permeate the language of poets, but since the rise of the web, something has changed. There used to be a kind of delay in contact, and also it happened only by invitation – through the newspapers, TV, during dinners with friends, in the pub, at school or on the streets. `
+      },
+      {
+        left: `Now that world is constantly available, at your fingertips, ready to be consumed in real time and acting intrusively when left unattended for too long. `,
+        right:`The world reveals itself through the screen, like a party crasher who immediately starts overbearing the party. And from all these screens, from the traditional to the new, language can be heard. In another comment Van Der Graaff describes a snapshot of that world and how it entered his poem: In this case, sentences from a episode of MTV Made invade the intimate scene between two lovers. The trivial words speak to me of a world of desire and tragedy. For example, in the concluding scene of the episode, a boy says to a girl:
 
-Am I comparing my everyday life with someone else's achievements?`,
+“I want you to feel free again.”` 
+      },
+      {
+        left: `Perhaps it is a gesture of kindness but the girl doubts his intentions. She suspects he has a hidden agenda and says: 
+        “what a good excuse.”
 
-        right: `Would I still feel behind if I could not see their progress?
+These are no trendy phrases to me. The imperative “play it cool” is pretty creepy if you think a bit about its implications.
+Someone who always wants to play it cool, could look at everything they see in the world and say “what a good excuse”.`,
+        right: `MTV Made is a reality show – the hybrid genre in which one never really knows what is ‘real’ or what has been scripted and in which the distinction between the two has become irrelevant. 
+What’s more, in the case of MTV Made, ‘reality’ is played out by teenagers (people who by definition are not what they are to become). They are ‘made’ into something they are not themselves. The Wikipedia-page of the program reads like a poem: 
+‘Selena is made into a surfer chick. / Richard is made into boyfriend material. / Abby is made into a hip hop dancer. / Christian is supposed to be made into a football player, but refuses to listen to his female coach and quits.’ And so on for another 280 lines, one for each episode.`
 
-My life does not need to follow someone else's timeline.`
       }
     ]
   },
@@ -482,27 +501,55 @@ My life does not need to follow someone else's timeline.`
 
   story03: {
     pages: [
-      {
-        left: `Being connected does not guarantee that we feel close to one another.
+      { leftTitle: "SUBLIMINALITATIONS",
+        left: `The camera ensures a view of the self from the outside, which is the impossible view and the affirming view. Do you see yourself from the inside or the outside? When you dream, do you dream yourself up from a third person perspective or do you roam about looking through your own eyes, locked in your body as usual? It’s a false dichotomy, probably. Of course, when I dream, I’m as locked in my own body as always, even when I look at myself from a distance. It’s all there at the same time: the bodily feel and the detached look.
+Another feedback loop: this one runs from me to the third eye (oh, the third eye) that permits the impossible yet so important view of myself from the outside,
+`, 
 
-We can be surrounded by others and still experience isolation.`,
-
-        right: `An experience of loneliness can happen in the middle of a crowd.
-
-Connection is more complex than proximity.
-
-What does it mean to truly belong?`
+        right: `thus affirming my very existence, then floats back into myself again, applying the third-eye-look on him. It’s like turning the tables after rolling around in the life-affirming gaze for a while, you try to see the camera so you can eventually take over the camera’s position and see what it sees. And since the camera really is him, it is him you are looking at now, and you’re not just you looking at him anymore (I mean, me looking at you), but through him you’re looking at yourself, and the feedback loop starts all over again.
+        `
       },
 
       {
-        left: `What does it mean to be present?
+        left: `A very concrete practice: the inner eye turns outer eye and feeds back again into your inner eye. It reads in double (quadruple) vision your own Twitter-feed like you were someone else (him, obviously). It scrolls through your own Facebook photos as if you were this other person. It is surveillance of the self as much as it is a crush on the self.
+It’s quite hard to put a finger on who’s watching who and for whom and why. What’s the affirmation you’re looking for? What’s the import? Well, what matters is that there’s affirmative action going on. Even if it’s just by looking at yourself through his eyes and then looking at him with your own eyes, et cetera,even if you’re an anonymous camera, masked, harnessed and armed, an all-seeing eye
+`,
 
-Was I excluded, or did I feel disconnected?`,
+        right: `without so much as an eye-socket to give the ball leverage. You and I, we are a certain somebody (in plural), and we’re watching from eye to eye, speaking from mouth to ear, it’s an action that propels love, love and, if you say so, lust, that same old lust that’s always been the bottom line, because lust equals affirmation.`
+      },
 
-        right: `Can belonging exist without constant attention?
+      {
+        left:`In the background music is playing. A soundtrack of earworms. The earworm, that repetitive form, is the soundtrack of the dome. You know, the song that’s stuck in your mind – and I don’t mean the latest obnoxious pop star thing or the stupid top 10 hits that blast out of every store you go to. No, this earworm is your song and you want to know everything there is to know about it. The words, the modulations, the change of chords;you need to know when exactly to turn your feet while you’re humming about half-dancing through the room. It’s a song that unleashes an energy in you that might be called wild, although the song is not necessarily wild in itself. But it has to be heard again and again so as to feel that energy again and again.
+        `,
+        right:`Somehow, the energy has something to do with he who is watching. The song is sung for him, it offers a direct entry into affirmation, it’s an easy high. Substance abuse, you could call it. Again and again and again, especially while getting up out of bed and performing the morning routine – everything starts with a morning routine – the song accompanies you; it is the first thing you hear after the alarm, the first thing you say, sing, to start the day. The song says it all, even if it’s just like screams on a scale (those are the best).`
+      },
+      {
+        left:`The daydream is like an earworm for sore eyes. One might say that that’s what I’m doing (loving): daydreaming. Daydreaming under the eye of the camera, or rather, daydreaming up the recordings the camera makes, probably even dreaming up the camera itself. You know, daydreams too are a repetition – of something that has happened in the past or something wished for in the future. Like a gif image it keeps replaying itself, it shifts and shapes.
+In the daydream, just like in a gif, the loop of images that keeps replaying before your eyes proves to be so fulfilling that you just keep watching. I’ve heard it say that a gif is of an open and patient nature, since it has no end point but just keeps moving on. The best gifs are the 
+        `,
+        right:`ones that do not wish to be sensational. They focus on small gestures – small, fulfilling gestures of bodies, which have you lingering, that endure being watched steadily, patiently. These gifs lend dignity to movements. You’ve never watched quite enough, you’ve never grasped them fully; they always seem to contain something new. It is precisely the small movements that can lift the gif right out of banality instead of plunging it down into banality.
 
-Physical presence and emotional belonging are not necessarily the same.`
+It’s also said, and I agree, that the gif doesn’t actually show the same thing over and over again but rather offers an opportunity to see something new with each loop you watch. It might be the same action playing out, but the repetition of `
+      },
+      {
+        left:`the same allows for a discovery of something more. Yes that’s it: it doesn’t offer something new but something more. Like when you stroll through a museum and instead of granting each work just a couple seconds’ glance you sit down and give yourself and the work the chance for more by looking at it over and over again, seeing more of the same and new instances of the same. The gif, moving as it is, all the while catching and fulfilling needy attention spans, has that exact complicity built in. The eye, the camera, makes you move in repetitive ways. Someone’s watching and that someone wants to watch. `,
+
+        right:` So you give him something more to watch. It’s a very nuanced movement you make, filled with meaning and significance that gets hinted at but isn’t very clearly articulated in itself, even if it just resides at the surface.
+
+Nothing’s to be found beneath the surface.
+
+You act like you are a gif – not a violent, bloody gif but a gif that subtly shows repetition in movement and makes the onlooker think: ‘I didn’t see it all just yet, I need to watch it again.’A simple show of both repetition and affirmation (which are one and the same, of course), a mode of practice through repetition, a practice that gets affirmation over and done with all at once.`      
+      },
+      {
+        left:`The architecture of the dome is characterized by repetition. It makes one move in repetition. It ensures that there’s always someone there with me looking, not leaving me to myself. It gives me a feeling of security, especially since that someone isn’t an almighty, all-seeing god, judging and damning and making us stick to the rules. No, that’s not the case anymore, this is someone who looks at you (me) because he’s interested. It makes me feel warm inside, very warm indeed, pleasant and affirmative, affirmed.
+At moments I forget about the dome being there and that doesn’t matter, because forgetting it means I don’t need it at the moment. Then it returns again with its impact of a meteorite, a shower of falling stars.`,
+        right: `That’s when you turn up, you, with a face and a body (yours), an eye that travels the heavens like a drone-dome. You, who might be anyone but at the same time can’t be anyone else than who you are now.
+
+(It sounds like love, maybe it is love.)
+
+The meteorite hits right there at my feet, smashes a hole in the ground, sends the debris right up into the air, hits me in the face until it starts falling down again and lands in a big circle around me, forming the perfect dome of stardust all around me. Everything I do from now on I do for you.`
       }
+
     ]
   },
 
@@ -513,26 +560,31 @@ Physical presence and emotional belonging are not necessarily the same.`
 
   story04: {
     pages: [
-      {
-        left: `An image does not contain all the relationships and decisions surrounding an event.
+      { leftTitle: "40: A Fictitious Smartphone Essay on Friendship",
+        left: `I am a friend to forget about.
 
-What we see is only a small part of what happened.`,
+I sit in my room and imagine everything that’s going on outside of these four walls. The movements of the people on their way – to each other, from each other, on their bikes, walking, calling, ‘running a little late’.
 
-        right: `The story of an event is not identical to the event itself.
+I wait.`,
 
-Online images create partial records.
+        right: `Research shows that on average, one loses two friends with each ‘life changing event’.
 
-The missing details are often completed by imagination.`
+Things counted as life changing events are: turning fifty, having children or children moving out, losing your job, getting married and/or
+a divorce, accidents-illnesses-death of a loved one (or yourself, I’d like to add).
+
+You lose so much already and then two friends give up on you too. How many friends one gains after such an event the researchers do not mention.`
       },
 
       {
-        left: `What did I know about the invitation?
+        left: `At what point do you call someone a friend? Formulating an answer to that question is like balancing on a cord drawn across an abyss just to prove to the ones who are securing you with a rope tied around their body that you trust them. A balancing act that might be disturbed just like that, by a light breeze. And then you are left alone.
 
-Could there have been an ordinary explanation?`,
+In general the question isn’t taken seriously, or, at most, up to the level of a school essay: ‘Define friendship.’ No one knows the answer,
+and no one dares to sidestep Aristotle.`,
 
-        right: `Did the photograph change my memory of that evening?
+        right: `A friend is someone whom you want to treat as a friend, that’s about all one can say about it. Tautological definitions are a sign that nothing ever really changes and this one indeed sounds like it’s coming straight out of Aristotle. ‘Virtuous is what a virtuous person would do, given your situation.’ A friend is someone whom you treat as a friend.
 
-Uncertainty is not evidence of rejection.`
+Still, tautological definitions are in themselves good definitions. They function; they immediately conjure up what that might be, who that would be. And they can’t be reversed. A beneficial situation doesn’t turn someone into a virtuous person; someone who is friendly with you isn’t by definition a friend.
+`
       }
     ]
   },
@@ -545,23 +597,50 @@ Uncertainty is not evidence of rejection.`
   story05: {
     pages: [
       {
-        left: `The visibility of others can produce the feeling that participation should never end.
+        leftTitle: "40: A Fictitious Smartphone Essay on Friendship",
+        left: `Proximity won’t let friendships bloom automatically, just like proximity isn’t a guarantee for or against rivalry. 
+        
+        The school yard has a bad reputation: as soon as there’s a case of gossiping, bullying or group forming, like in a work situation or a neighborhood, you can be dead certain that someone will start to mumble that ‘it’s just like in the school yard’.`,
 
-Every missed gathering can appear to be a lost opportunity.`,
+        right: `Whatever.
 
-        right: `When social life becomes continuously visible, ordinary absence may feel like a personal failure.
+I can engage in profound longing for the extended enclosure that the school yard gave us. Round, offering itself to your view all at once and with enough space for everyone. Plenty of hiding spots in case of rain. Multiple entries and exits. A panopticon, but with porous walls.
 
-But is participation always necessary for belonging?`
+Proximity might not lead to friendship immediately, without a shared space it gets a lot harder to start one and to keep one going.`
       },
 
       {
-        left: `What am I imagining happened without me?
+        left: `A shared space and a shared time: both are essential, but sometimes you can hardly tell them apart.
 
-Do I want to participate or do I want to feel wanted?`,
+There was always a tomorrow when we met in the school yard. Time went by without you noticing it and left some kind of residue behind. Layer after layer a ground grew beneath our feet, a shared ground. We walked about on the same ground, and the longer we walked on there, the more obvious it became that the ground was something we shared. From that moment on we were friends, no one would be able to stop it. The school yard, one might say, was duration turned tangible, right beneath our feet.`,
 
-        right: `Would being there necessarily have made me happier?
+        right: `(‘Duration means nothing more than long,’ someone else mumbles. 
+   Yeah 
+     sure,
+         and in Dutch ‘duur’ means expensive, but what use is all that?)`
+      },
+       {
+        left: `I haven’t lived in that little town for quite some time now, with the one school on the one side and the other on the other and the two primary schools in the middle. Most of my class mates left too. They still live just around the corner, basically. But even though we moved to the same city, we couldn’t take the ground beneath our feet – the duration turned tangible with us. Every day everyone fanned out, like so many kids of a big family; to an office, to the university campus, to construction sites, event spaces, institutions, or to the work-at-home desk in the back room, along highways, through train stations, or on the bike.`,
+        right: `At night I did little to nothing. I waited for the weekend, but even then not a lot happened.
 
-I can care about my friends without participating in every moment.`
+I wanted to have a local hangout. Such a hangout would grace us with the possibility to find each other without having to go through too much trouble and the residue of friendship would start to come down again. A local hangout would be like a school yard for grown-ups.`
+      },
+      {
+        left: `It can be seen in TV-shows, where there’s always a fixed location which
+functions as a school yard. The archetype (Aristotle might have come up
+with it) is to be found in the TV-show Friends. To be clear: that was
+absolutely not what I had in mind. That show is younger than I am, we’ve
+been friends for far longer than those folk, that’s for sure. Phonies. `,
+        right: `Besides, our interest was not coffee, but booze.`
+      },
+      {
+        left: `Of course the philosophers regard the philosophical characteristics of friendship as the most important, so they claim that friends should make each other into better persons or must intellectually challenge eachother, but if you ask me the most important friendships are all about fun: doing fun things together.Not just talking, but doing stuff that lets you measure time. Anna and I could talk 
+          ab
+        ra
+            ca
+        da
+             bra for an hour on end,`,
+        right: `just phantasy words and sounds. We didn’t need real words, we understood each other anyway. Those were elongated nights, I remember them well (warm). That you’re allowed after some time to ring a doorbell in the middle of the night in case of emergency is an added asset of such a friendship. Discussing virtues or the validity of arguments is somewhere at the bottom of the list of priorities. Unless you think that’s fun.`
       }
     ]
   },
@@ -573,24 +652,60 @@ I can care about my friends without participating in every moment.`
 
   story06: {
     pages: [
-      {
-        left: `The demand to improve ourselves can turn everyday existence into continuous self-evaluation.
+      { leftTitle: "40: A Fictitious Smartphone Essay on Friendship",
+        left: `The friends don’t update along but are left behind. Update into obsolescence.
 
-We begin to measure ourselves through visible performance.`,
+‘Sorry, drinks are calling.’
 
-        right: `A society organized around performance can make private aspirations feel subject to measurement.
+`,
 
-Does achievement determine the value of a life?`
+        right: `Maybe there’s no difference. If a status is updated ‘in real life’, you can see it doing the same on the social networks: the meter starts to
+count, first a few are added, then handfuls, dozens, hundreds at once. In this violence of the masses the old friendships are rendered invisible, they will always succumb to those with greater status.
+
+This other sort of status update can just as well be regarded as a friend update. People need to be tagged in pictures, a little box
+circumscribing their faces. On Twitter: the reply, the favorite, the retweet. `
       },
 
       {
-        left: `What kind of future am I expected to pursue?
+        left: `(...)By the way, don’t expect this familiarity to be heartfelt, the first name treatment is automated, as we all know. So please, just automate
+your own smile as well if it doesn’t come naturally, and your good-spirited greeting too. And in case you don’t feel like it, don’t be
+surprised if you die alone, zero (0) friends, found rotting and foul-smelling in your dirty apartment after a week or two.
 
-Whose approval am I seeking?`,
+Isn’t that how friendship is threatened, rather than by an inflation in words? 
+`,
 
-        right: `Is the feeling of falling behind based on actual circumstances?
+        right: `The first time I heard gossiping I must have been around seven years old. I was sitting in the municipal pool with two of my class mates. One said: ‘Kelly’s nails are so ugly, did you see?’ I was stupefied, I never could have thought you could do something like that with language. (Of course I didn’t think that, but I can’t describe it another way.) Saying something about someone who wasn’t there, and not just something like ‘I played with Kelly’ or ‘Kelly’s coming over’ or ‘Tomorrow’s Kelly’s birthday’ or – and this would’ve been close, but still factual – ‘Kelly till believes in Santa Claus’, no, not a statement that informs you of something, but a remark like a poke in your ribs, a remark that set things moving.`
+      },
+      {
+        left: ` Moving within me, because now I had to answer and not just like that, not just like ‘yeah I know’ or ‘you got a present?’ or even ‘ha ha, I don’t!’, no, something flushed through those words, something that I might as well call morality. Whatever I’d say, it would establish an alliance: for or against Kelly. And with that: for or against the gossiper. So I said nothing, but listened to my other classmate who answered: ‘Yeah, gross, her nails are so ugly.’
+`,
+        right:`Josh was my best friend. Evidently I was secretly in love with him. I didn’t dare tell him because my greatest fear was to get turned down.
+Would it have been different if there was texting, Facebook, WhatsApp? I think so. It’s so much easier to say what you think in 160 characters that might have been sent to the wrong person ‘by accident’.
+`
+      },
+      {
+        left: `At times my crush on Josh passed – quite often it did actually, because as a teenager I was in love with many people. I kept dreaming about him until years later, long after we didn’t meet up anymore. I dreamt everything turned out right.
 
-A meaningful life is not identical to a successful public image.`
+Then I ran into him. I was well on my way to forget him, so when I saw him I said, as if it hadn’t taken me half a dozen years to get there: ‘I used to be so much in love with you, I was convinced you were the love of my life.’ He said: ‘Same. Me too.’`,
+        right: `Here’s a slogan for friendship for you: ‘A woman and a men being lovers is a friendship-bomb.’
+
+I let the bomb explode in his face.
+In the end friendship isn’t a product, it’s destruction. A self-igniting friendship bomb. The crack in the seamless, happy, content, familiar, is
+where true friendship reveals itself, but then boom! it goes up in the air.
+
+I read about the terror of presence and think of the corny social network Hyves, where everything was covered in the vaseline filter of
+innocence: Ich bin dabei!`
+      },
+      {
+        left: `I’m absent. My chat function is turned off by default. My response time lies well over five seconds. I read everything, but the degree of my
+interactivity is unpredictable. I won’t let myself be pushed about.
+
+Now I hardly get any messages at all. Sometimes I take a tour of the networks, leaving a trace of hearts and smileys, so as to return to
+myself the glow of presence. It’s like I’m trying to make an energy saving bulb light up using a bike, I can see a shimmer of light in the
+distance, but my legs always get tired first.`,
+        right:`My phone sends me a notification: ‘Wer am meisten liebt, ist der Unterlegene und muss leiden.’
+
+      Translate.`
       }
     ]
   },
@@ -602,25 +717,54 @@ A meaningful life is not identical to a successful public image.`
 
   story07: {
     pages: [
-      {
-        left: `Comparison becomes powerful when diverse experiences are reduced to a single scale.
+      { leftTitle: "40: A Fictitious Smartphone Essay on Friendship",
+        left: `(...)I’m just not able to demetricate myself.
 
-Different journeys begin to look like a competition.`,
 
-        right: `Two lives cannot be fully compared using visible achievements alone.
 
-The differences between them cannot be measured through a single timeline.`
+I’m digressing. The kitchen table, back to the kitchen table. Camera’s on.`,
+
+        right: `The kitchen table of the nuclear family is the unity of friendliness, that’s how it goes nowadays. Everyone is supposed to be friendish, your mother and father to begin with. If you’re not my friend, you’re my enemy, in between there’s nothing. Not at home, not anywhere. It’s not necessary to have a laughing fit, surely, but if you can’t handle a joke, if you don’t have a system of idiomatic jokes at your disposal, if goddamnit you don’t understand my jokes, then remove yourself from my kitchen table.`
       },
 
       {
-        left: `Which achievements am I choosing to compare?
+        left: `Those people who call you by your first name all the time. Those people, Anna. Don’t miss out, Josh. Last chance, John. It’s the first name treatment, the great equalizer. Everywhere everyone addresses you in the same way – as long-awaited, as old acquaintance, as way back when, as friend. 
+        
+Hi friend, hi Tom and Dick and Anna too.
 
-What parts of another person's journey remain invisible?`,
+They want to sell you stuff, like I don’t get that! Hi marketer! Hi ad man, hi communications worker, get lost, you commicaterslaver! `,
 
-        right: `Why do I treat a different timeline as a failure?
+        right: `When I’ve been trolling around, lazily filling out forms, the algorithm speaks to me: hi M, hi X, hi what de fuck.
+Like being John Malkovich in the movie Being John Malkovich there’s no escaping your own name.
 
-Difference is not proof of deficiency.`
-      }
+Malkovich, Malkovich, Malkovich. 
+
+(But I already knew that: even if you disappear towards the east, you’ll still be chained to yourself.)
+`
+      },
+      {
+        left: `No one believes companies to really be your friend. The reverse might be true: we count companies to our friends because they’re always there for us, always have something waiting for us, never disappoint us and are
+always ready to please us. You’re always allowed to visit their website in the middle of the night. Friends could take that as an example. Can’t they treat me a bit more like a product? Haven’t I deserved that?`,
+      right: `By the way, don’t expect this familiarity to be heartfelt, the first
+name treatment is automated, as we all know. So please, just automate
+your own smile as well if it doesn’t come naturally, and your
+good-spirited greeting too.
+
+And in case you don’t feel like it, don’t be surprised if you die alone, zero (0) friends, found rotting and foul-smelling in your dirty apartment after a week or two. Isn’t that how friendship is threatened, rather than by an inflation in words? It turns into a product that is subject to the laws of demand and supply, a product that companies can provide better, faster, more accurately and cheaper than people themselves.`
+    },
+    {
+      left: `Someone is being loud in the street. ‘I gave my students an assignment.
+They have to write about a dilemma that’s bothering them, now, in this very moment. You know, confrontation, collision, it’s either/or is what I say to them; you have to make a choice, it is your responsibility, 
+DOING NOTHING IS A CHOICE IN ITSELF,
+ and the result will be tragic, I don’t forget to mention that, it’ll always be an unhappy end in some way or another, a dilemma means needing to sacrifice something or someone, perhaps yourself, and that’s why it makes you feel bad and won’t leave you alone, you’re being tossed back and forth between conflicting interests, desires, fears, but you must, you MUST, you MUST DO something.`,
+      right:`‘Remarkable,’ the other says.`
+    },
+    {
+      left: `I have moved again, way more than half a kilometer east, but not way way more. I have pulled myself out of the enclosed extension of the school yard and landed in a desert made of concrete and steel, like a giant has picked me up from the rumble below with its thumb and finger and has dropped the figurine a bit further ahead. I myself was the giant, of course, I was giant and figurine all at once. From high on up in the sky, bungling by the back of my coat, in between a thumb and finger as big as myself, I saw them, my friends, distancing themselves from me, or I from them. The house I was a friend of, the local hangout and far out back, the school yard.
+      `,
+      right: `And suddenly I saw it! They where standing at the school yard, not still, but again, not the same one, but another. The school belonged to their kids! I had nothing to find there, moreover, if I would be hanging out there each day surely I would get arrested on account of suspicious behavior.
+      `
+    }
     ]
   },
 
@@ -632,23 +776,30 @@ Difference is not proof of deficiency.`
   story08: {
     pages: [
       {
-        left: `Immediate access to social information may encourage us to react before we understand.
+  leftTitle: "40: A Fictitious Smartphone Essay on Friendship",
 
-We witness an event without knowing its full context.`,
+  left: `This other sort of status update can just as well be regarded as a friend update. People need to be tagged in pictures, a little box circumscribing their faces. On Twitter: the reply, the favorite, the retweet.
+   
+  Everyone’s promoted. 
+   You, you, and you! 
+   
+  The less often you are invited to join, the faster you run behind in the game of rankings, without mercy you float downwards, to that unholy place that no-one ever reaches in their scrollings, or even further, into the bottomless pit from  `,
 
-        right: `The ability to see social activity does not provide the full context of every decision.
 
-Sometimes we construct explanations before asking questions.`
+  right: `where no update is ever called up to parade on the feeds of the network. You’re parading alright, but only in front of the mirror and behind the mirror there is no-one left.
+
+  Worst of all is demotion. You’ve been hidden, muted, ignored, given the silent treatment, like could happen in the school yard. Unlike was the case there, online there’s no one to notice. Demotion is invisible. It makes the humiliation a lonely thing (yes, that is possible), solely those who are not-updated-anymore feel that they’re left behind by the happy crew. `
       },
 
       {
-        left: `Did I expect an invitation that was never promised?
+        left: `  Only the bots call for them still. 
+       `,
 
-What did I assume about our friendship?`,
+        right: `I recount my friends: on Facebook 489, on Twitter 1465, on Instagram 74. 
+        
+The magical line of 2000 (well over 10x150) has been crossed. Although those last two categories technically aren’t friends, but followers. In real life it’s still 40. 
 
-        right: `Could I ask instead of silently constructing an explanation?
-
-Other people's actions do not automatically determine my identity.`
+5+10+25.`
       }
     ]
   },
@@ -661,23 +812,32 @@ Other people's actions do not automatically determine my identity.`
   story09: {
     pages: [
       {
-        left: `Digital communication makes some relationships visible while leaving others hidden.
+        leftTitle: "40: A Fictitious Smartphone Essay on Friendship",
+        left: `Since the internet time and space have changed. Everything is close, so nothing is close. Everything moves fast, so nothing lasts. More and more of life takes place in non-lieux – places that aren’t real places, places without history, places that can’t be pointed out on a map, which lack in identity and for ever hold you in transit, a commuter or transferring passenger.`,
 
-The existence of a private space can feel like a form of exclusion.`,
-
-        right: `But missing information is not proof of hostile intention.
-
-Privacy and rejection are not necessarily the same thing.`
+        right: `Social media are non-lieux like that and that’s the reason why the cement holding connections between people together, holding friends together, would be crumbling. ‘Social media’ can’t be pointed out, can’t be traversed, there’s no landscape to longingly watch rushing by as you’re on your way there.`
       },
 
       {
-        left: `Does a private group chat necessarily mean exclusion?
+        left: `It takes no time to get there and that shouldn’t be understood in a positive way, no, it rather signifies how time collapses, which makes all meaning disappear with a hush. Proximity means nothing anymore. And when proximity means nothing anymore, because everyone is always close, then time itself will become weightless, meaningless, because we never spend any time with anyone anymore. Who knows you your whole life? We rush from one friendship to the next with the same ease as we switch from one job to the next.`,
 
-What do I actually know about their conversations?`,
+        right: `That’s what I read, sort of.`
+      },
 
-        right: `Am I confusing privacy with rejection?
+      {
+        left: `My smartphone is in my hand. It is a space shared with dozens of people,
+or whatever you want to call them. It is a school yard, panopticon, fence, hangout, campus, city center, house.
 
-I do not need access to every space in order to belong.`
+A kitchen table.
+
+The professors pronounce their doom for us, sitting at the kitchen table. Camera on.`,
+
+        right: `We’ve lost our ability to talk, we don’t know each other anymore, man has turned into an animal, while he was so productively working on his own civilization (ha ha). No one is able to keep his attention on a conversation for more than a minute anymore, is what they say. The smartphone is guilty, they say. The smartphone drives a wedge in the friendly treatment, in the truly friendly treatment, the treatment of true friends, not the phony connections that dress up in fancy (or ugly) words as old as the middle ages. The smartphone is smart to yield so much money, otherwise it would have been banned already a long time ago.`
+      },
+      {
+        left: `I try to remember conversations I supposedly had before and now miss out on. I had the school yard, the city center, for a short while I even had a local hangout, and the friend-of-the-house-house. There was talking and eating, drinking, dancing and kissing. There were jokes being made: word jokes, bad jokes, inside jokes. What conversations were left behind there, which got lost?`,
+
+        right: `I can’t remember and I don’t have to. It is a well-known fact that the conversation we are mourning over is the conversation at the kitchen table, where everyone tells how their day went, one by one. A stringent, although not necessarily wide-spread norm, the holy norm of the higher middle class, a WASP-like utopia born in the nuclear family, one that I know of only through American TV-shows.`
       }
     ]
   },
@@ -689,25 +849,54 @@ I do not need access to every space in order to belong.`
 
   story10: {
     pages: [
-      {
-        left: `When success becomes a public performance, private satisfaction may become secondary.
+      { leftTitle: "40: A Fictitious Smartphone Essay on Friendship",
+        left: `(...)I’m just not able to demetricate myself.
 
-Achievement becomes something that must be displayed.`,
 
-        right: `The public display of achievement can influence what people consider valuable.
 
-Would our definitions of success change without an audience?`
+I’m digressing. The kitchen table, back to the kitchen table. Camera’s on.`,
+
+        right: `The kitchen table of the nuclear family is the unity of friendliness, that’s how it goes nowadays. Everyone is supposed to be friendish, your mother and father to begin with. If you’re not my friend, you’re my enemy, in between there’s nothing. Not at home, not anywhere. It’s not necessary to have a laughing fit, surely, but if you can’t handle a joke, if you don’t have a system of idiomatic jokes at your disposal, if goddamnit you don’t understand my jokes, then remove yourself from my kitchen table.`
       },
 
       {
-        left: `Is success a destination or an ongoing process?
+        left: `Those people who call you by your first name all the time. Those people, Anna. Don’t miss out, Josh. Last chance, John. It’s the first name treatment, the great equalizer. Everywhere everyone addresses you in the same way – as long-awaited, as old acquaintance, as way back when, as friend. 
+        
+Hi friend, hi Tom and Dick and Anna too.
 
-What achievements have I stopped recognizing in myself?`,
+They want to sell you stuff, like I don’t get that! Hi marketer! Hi ad man, hi communications worker, get lost, you commicaterslaver! `,
 
-        right: `Would my goals change without an audience?
+        right: `When I’ve been trolling around, lazily filling out forms, the algorithm speaks to me: hi M, hi X, hi what de fuck.
+Like being John Malkovich in the movie Being John Malkovich there’s no escaping your own name.
 
-I can define accomplishment through my own choices.`
-      }
+Malkovich, Malkovich, Malkovich. 
+
+(But I already knew that: even if you disappear towards the east, you’ll still be chained to yourself.)
+`
+      },
+      {
+        left: `No one believes companies to really be your friend. The reverse might be true: we count companies to our friends because they’re always there for us, always have something waiting for us, never disappoint us and are
+always ready to please us. You’re always allowed to visit their website in the middle of the night. Friends could take that as an example. Can’t they treat me a bit more like a product? Haven’t I deserved that?`,
+      right: `By the way, don’t expect this familiarity to be heartfelt, the first
+name treatment is automated, as we all know. So please, just automate
+your own smile as well if it doesn’t come naturally, and your
+good-spirited greeting too.
+
+And in case you don’t feel like it, don’t be surprised if you die alone, zero (0) friends, found rotting and foul-smelling in your dirty apartment after a week or two. Isn’t that how friendship is threatened, rather than by an inflation in words? It turns into a product that is subject to the laws of demand and supply, a product that companies can provide better, faster, more accurately and cheaper than people themselves.`
+    },
+    {
+      left: `Someone is being loud in the street. ‘I gave my students an assignment.
+They have to write about a dilemma that’s bothering them, now, in this very moment. You know, confrontation, collision, it’s either/or is what I say to them; you have to make a choice, it is your responsibility, 
+DOING NOTHING IS A CHOICE IN ITSELF,
+ and the result will be tragic, I don’t forget to mention that, it’ll always be an unhappy end in some way or another, a dilemma means needing to sacrifice something or someone, perhaps yourself, and that’s why it makes you feel bad and won’t leave you alone, you’re being tossed back and forth between conflicting interests, desires, fears, but you must, you MUST, you MUST DO something.`,
+      right:`‘Remarkable,’ the other says.`
+    },
+    {
+      left: `I have moved again, way more than half a kilometer east, but not way way more. I have pulled myself out of the enclosed extension of the school yard and landed in a desert made of concrete and steel, like a giant has picked me up from the rumble below with its thumb and finger and has dropped the figurine a bit further ahead. I myself was the giant, of course, I was giant and figurine all at once. From high on up in the sky, bungling by the back of my coat, in between a thumb and finger as big as myself, I saw them, my friends, distancing themselves from me, or I from them. The house I was a friend of, the local hangout and far out back, the school yard.
+      `,
+      right: `And suddenly I saw it! They where standing at the school yard, not still, but again, not the same one, but another. The school belonged to their kids! I had nothing to find there, moreover, if I would be hanging out there each day surely I would get arrested on account of suspicious behavior.
+      `
+    }
     ]
   },
 
@@ -718,24 +907,53 @@ I can define accomplishment through my own choices.`
 
   story11: {
     pages: [
-      {
-        left: `Visibility and recognition are different experiences.
+       { leftTitle: "SUBLIMINALITATIONS",
+        left: `The camera ensures a view of the self from the outside, which is the impossible view and the affirming view. Do you see yourself from the inside or the outside? When you dream, do you dream yourself up from a third person perspective or do you roam about looking through your own eyes, locked in your body as usual? It’s a false dichotomy, probably. Of course, when I dream, I’m as locked in my own body as always, even when I look at myself from a distance. It’s all there at the same time: the bodily feel and the detached look.
+Another feedback loop: this one runs from me to the third eye (oh, the third eye) that permits the impossible yet so important view of myself from the outside,
+`, 
 
-Being seen is not necessarily the same as being understood.`,
-
-        right: `A person may be visible without feeling understood.
-
-Recognition involves more than the simple presence of others.`
+        right: `thus affirming my very existence, then floats back into myself again, applying the third-eye-look on him. It’s like turning the tables after rolling around in the life-affirming gaze for a while, you try to see the camera so you can eventually take over the camera’s position and see what it sees. And since the camera really is him, it is him you are looking at now, and you’re not just you looking at him anymore (I mean, me looking at you), but through him you’re looking at yourself, and the feedback loop starts all over again.
+        `
       },
 
       {
-        left: `Did anyone actually ignore me?
+        left: `A very concrete practice: the inner eye turns outer eye and feeds back again into your inner eye. It reads in double (quadruple) vision your own Twitter-feed like you were someone else (him, obviously). It scrolls through your own Facebook photos as if you were this other person. It is surveillance of the self as much as it is a crush on the self.
+It’s quite hard to put a finger on who’s watching who and for whom and why. What’s the affirmation you’re looking for? What’s the import? Well, what matters is that there’s affirmative action going on. Even if it’s just by looking at yourself through his eyes and then looking at him with your own eyes, et cetera,even if you’re an anonymous camera, masked, harnessed and armed, an all-seeing eye
+`,
 
-What expectations did I bring into the gathering?`,
+        right: `without so much as an eye-socket to give the ball leverage. You and I, we are a certain somebody (in plural), and we’re watching from eye to eye, speaking from mouth to ear, it’s an action that propels love, love and, if you say so, lust, that same old lust that’s always been the bottom line, because lust equals affirmation.`
+      },
 
-        right: `Could I have experienced the same moment differently?
+      {
+        left:`In the background music is playing. A soundtrack of earworms. The earworm, that repetitive form, is the soundtrack of the dome. You know, the song that’s stuck in your mind – and I don’t mean the latest obnoxious pop star thing or the stupid top 10 hits that blast out of every store you go to. No, this earworm is your song and you want to know everything there is to know about it. The words, the modulations, the change of chords;you need to know when exactly to turn your feet while you’re humming about half-dancing through the room. It’s a song that unleashes an energy in you that might be called wild, although the song is not necessarily wild in itself. But it has to be heard again and again so as to feel that energy again and again.
+        `,
+        right:`Somehow, the energy has something to do with he who is watching. The song is sung for him, it offers a direct entry into affirmation, it’s an easy high. Substance abuse, you could call it. Again and again and again, especially while getting up out of bed and performing the morning routine – everything starts with a morning routine – the song accompanies you; it is the first thing you hear after the alarm, the first thing you say, sing, to start the day. The song says it all, even if it’s just like screams on a scale (those are the best).`
+      },
+      {
+        left:`The daydream is like an earworm for sore eyes. One might say that that’s what I’m doing (loving): daydreaming. Daydreaming under the eye of the camera, or rather, daydreaming up the recordings the camera makes, probably even dreaming up the camera itself. You know, daydreams too are a repetition – of something that has happened in the past or something wished for in the future. Like a gif image it keeps replaying itself, it shifts and shapes.
+In the daydream, just like in a gif, the loop of images that keeps replaying before your eyes proves to be so fulfilling that you just keep watching. I’ve heard it say that a gif is of an open and patient nature, since it has no end point but just keeps moving on. The best gifs are the 
+        `,
+        right:`ones that do not wish to be sensational. They focus on small gestures – small, fulfilling gestures of bodies, which have you lingering, that endure being watched steadily, patiently. These gifs lend dignity to movements. You’ve never watched quite enough, you’ve never grasped them fully; they always seem to contain something new. It is precisely the small movements that can lift the gif right out of banality instead of plunging it down into banality.
 
-Feeling unseen does not mean I have no significance.`
+It’s also said, and I agree, that the gif doesn’t actually show the same thing over and over again but rather offers an opportunity to see something new with each loop you watch. It might be the same action playing out, but the repetition of `
+      },
+      {
+        left:`the same allows for a discovery of something more. Yes that’s it: it doesn’t offer something new but something more. Like when you stroll through a museum and instead of granting each work just a couple seconds’ glance you sit down and give yourself and the work the chance for more by looking at it over and over again, seeing more of the same and new instances of the same. The gif, moving as it is, all the while catching and fulfilling needy attention spans, has that exact complicity built in. The eye, the camera, makes you move in repetitive ways. Someone’s watching and that someone wants to watch. `,
+
+        right:` So you give him something more to watch. It’s a very nuanced movement you make, filled with meaning and significance that gets hinted at but isn’t very clearly articulated in itself, even if it just resides at the surface.
+
+Nothing’s to be found beneath the surface.
+
+You act like you are a gif – not a violent, bloody gif but a gif that subtly shows repetition in movement and makes the onlooker think: ‘I didn’t see it all just yet, I need to watch it again.’A simple show of both repetition and affirmation (which are one and the same, of course), a mode of practice through repetition, a practice that gets affirmation over and done with all at once.`      
+      },
+      {
+        left:`The architecture of the dome is characterized by repetition. It makes one move in repetition. It ensures that there’s always someone there with me looking, not leaving me to myself. It gives me a feeling of security, especially since that someone isn’t an almighty, all-seeing god, judging and damning and making us stick to the rules. No, that’s not the case anymore, this is someone who looks at you (me) because he’s interested. It makes me feel warm inside, very warm indeed, pleasant and affirmative, affirmed.
+At moments I forget about the dome being there and that doesn’t matter, because forgetting it means I don’t need it at the moment. Then it returns again with its impact of a meteorite, a shower of falling stars.`,
+        right: `That’s when you turn up, you, with a face and a body (yours), an eye that travels the heavens like a drone-dome. You, who might be anyone but at the same time can’t be anyone else than who you are now.
+
+(It sounds like love, maybe it is love.)
+
+The meteorite hits right there at my feet, smashes a hole in the ground, sends the debris right up into the air, hits me in the face until it starts falling down again and lands in a big circle around me, forming the perfect dome of stardust all around me. Everything I do from now on I do for you.`
       }
     ]
   },
@@ -747,24 +965,31 @@ Feeling unseen does not mean I have no significance.`
 
   story12: {
     pages: [
+      { leftTitle: "40: A Fictitious Smartphone Essay on Friendship",
+        left: `Idea: a plug-in or app called ‘Ranking Your Friends’, which based on your social networks puts all your friends in order, 
+the order of importance, status, seniority, whatever you wish.
+
+Undoubtedly such a thing exists already. I once saw a Facebook app that visualized the mutual relationships of all your connections and, oh, how great it felt when it turned out that for one of my friends (10) I was in the center of everything.
+
+It exists, no matter what. `,
+
+        right: `The algorithmic ordering of the feed as you see it when you’re logged in puts your friends in order all the time.
+
+That’s nothing more than the result of the game ‘Ranking Your Friends’, a game that has everyone hooked and which we keep playing over and over. Who do you see, who don’t you see? Every action is a move in the game, whether you want to play or not. The algorithm don’t lie.
+In this way, the most successful friends turn into the least forgettable ones. Although, when you’re a nobody in real life – someone whom no one will think of by themselves – then at least online you can keep the memory of yourself alive.
+`},
+
       {
-        left: `Continuous access to other people's moments can intensify the imagined meaning of absence.
+        left: `I’ve heard say that ‘there is status updates, but no friendship updates.’ I didn’t immediately understand whether it referred to status
+updates put on Facebook or updates in your actual status – your salary and your prestige and everything that tags along: the social circles you move in, jokes you make, what you eat, where you go out – that leave your friends hanging. The friends don’t update along but are left behind. Update into obsolescence. 
 
-Images invite us to imagine experiences beyond the frame.`,
+‘Sorry, drinks are calling.’`,
 
-        right: `An image can become a screen onto which we project fears and expectations.
+        right: `Maybe there’s no difference. If a status is updated ‘in real life’, you can see it doing the same on the social networks: the meter starts to
+count, first a few are added, then handfuls, dozens, hundreds at once. In this violence of the masses the old friendships are rendered invisible, they will always succumb to those with greater status.
 
-What is visible, and what have we invented?`
-      },
-
-      {
-        left: `Why did this photograph affect me?
-
-What did I imagine about the atmosphere?`,
-
-        right: `Would I interpret it differently if I felt secure?
-
-My emotional response is real, but my interpretation can remain open.`
+This other sort of status update can just as well be regarded as a friend update. People need to be tagged in pictures, a little box circumscribing their faces.
+`
       }
     ]
   },
@@ -776,26 +1001,31 @@ My emotional response is real, but my interpretation can remain open.`
 
   story13: {
     pages: [
-      {
-        left: `Digital platforms encourage the presentation of exceptional moments.
+      { leftTitle: "40: A Fictitious Smartphone Essay on Friendship",
+        left: `Josh was my best friend. Evidently I was secretly in love with him. I didn’t dare tell him because my greatest fear was to get turned down.
+Would it have been different if there was texting, Facebook, WhatsApp? I think so. It’s so much easier to say what you think in 160 characters that might have been sent to the wrong person ‘by accident’.
+(..)
+Here’s a slogan for friendship for you: ‘A woman and a men being lovers
+is a friendship-bomb.’
 
-Ordinary life becomes less visible than extraordinary experiences.`,
+I let the bomb explode in his face.`,
+        right:`In the end friendship isn’t a product, it’s destruction. A self-igniting friendship bomb. The crack in the seamless, happy, content, familiar, is
+where true friendship reveals itself, but then boom! it goes up in the air.
 
-        right: `The circulation of highlights can make everyday experience appear less valuable.
-
-But who decides what is interesting?
-
-Can an ordinary moment be meaningful?`
+I read about the terror of presence and think of the corny social network Hyves, where everything was covered in the vaseline filter of
+innocence: Ich bin dabei!`
       },
 
       {
-        left: `What makes a life interesting?
+        left: `I’m absent. My chat function is turned off by default. My response time lies well over five seconds. I read everything, but the degree of my
+interactivity is unpredictable. I won’t let myself be pushed about.
 
-Who benefits when ordinary life feels insufficient?`,
+Now I hardly get any messages at all. Sometimes I take a tour of the networks, leaving a trace of hearts and smileys, so as to return to myself the glow of presence. It’s like I’m trying to make an energy saving bulb light up using a bike, I can see a shimmer of light in the distance, but my legs always get tired first.
+`,
 
-        right: `Would I judge my life differently without social media?
+        right: `My phone sends me a notification: ‘Wer am meisten liebt, ist der Unterlegene und muss leiden.’
 
-An ordinary life can still be meaningful.`
+Translate.`     
       }
     ]
   },
@@ -807,24 +1037,51 @@ An ordinary life can still be meaningful.`
 
   story14: {
     pages: [
-      {
-        left: `Social expectations can transform time into a measure of productivity.
+      { leftTitle: "THE POST-DIGITAL CONDITION",
+        left: `Almost two hundred years after Demons, it has become doctrine to find, be and stay true to yourself. No one really knows how this is accomplished, however. After all you are also expected to continually rise above yourself and reinvent yourself, again and again. We live in a performance society wherein you design your identity and play different roles in different contexts. Context collapse looms, as you act a role that doesn’t match your public at that particular moment, when for instance a photo of you partying surfaces on your boss’s timeline.
+      `,
 
-Every period of life seems to demand a visible achievement.`,
+        right: `And if you can’t manage to act out the performance meticulously, like a magic trick, it’s your own fault, you are obviously incompetent. Being one’s own person so that no one will believe it? I would rather adopt the role of someone else, in the hope that someone, anyone, will believe that it is me.
+In Sheila Heti’s novel How Should a Person Be? the main character, Sheila, laments: ‘You can admire anyone for being themselves. It’s hard not to, when everyone’s so good at it.
 
-        right: `Periods of uncertainty may feel wasted when time is measured primarily through achievement.
-
-What if growth does not always appear as progress?`
+There’s one exception, one person who is not good at being themselves: Sheila herself. `      
       },
-
       {
-        left: `Why am I measuring time through milestones?
+        left: `Of course, we all think this: as I follow a shadow that vaguely resembles myself, people around me seem to sail through life with envious ease. How do they manage it? How do they stay themselves without any problems, while I have no idea who my own person is?
+To answer the question set forth in the title of the novel, Sheila turns to the people around her: friends, boyfriends, artists, career coaches, therapists. She transcribes emails, records conversations, flips through the pages of books and makes an attempt to write. Who she is, how and what she should be, be it hairdresser, queen of blowjobs, playwright, wife or recreational drug user, she does not know.
+`,
+        right:  ` Adopting a role for yourself, like Pyotr put it, may on reflection be an adequate description of modern life. What is the self, after all? Nobody really knows. Self-help gurus claim it is becoming and manifold and at the same time it exists in its authentic form; it is both dependent and ideally autonomous. 
+        You can never completely coincide with the self, never grasp it completely, but you can at least try to stay close to it. The self is a useful illusion – one talks about it as if it exists, and that’s really all one can say about it.
+By extension, this applies to the rest of reality too. `
+      },
+      {
+       left: ` Reality is reclining out of focus, it hides behind stories, images, interpretations, make-believe and perversion. ‘Reality’ is only one of the many contexts (and a boring one at that) in a world which is saturated with photos, videos, sounds, music, whispered, shouted and written words, language and signs, links, screens, buttons, interactive installations, acceleration and amnesia. In the post-digital condition it seems the world and reality irreversibly drift apart.
+       `,
+       right: `‘Post-digital’ doesn’t mean that the digital era is behind us. The concept heralds a new phase wherein the digital has become self-evident, hardly distinct from the ‘non-digital’. The digital turn has been accomplished, there’s no way back. You’ll just have to put up with it, just like you live with the neutrinos that rage, billions per second, through the material body which is yours.
+      
+       In the post-digital, reality has also become difficult to recognize, just like the self. At the same time, it can’t be avoided either. `
+      },
+      {
+        left:`  It seems we are obsessed with reality, but before everything, the (social) media are already there, making an act of it, a story, an anecdote. In a comment on the Dutch poetry blog ooteoote, poet Maarten van der Graaff wrote the following reaction in a discussion that arose around one of his poems: ‘Even if I resist, the world in which I exist invades my language, even with only a slight cough, and that world, next to so many other and far worse things, can be mundane and exhibitionistic (...) This is no joke to me, nor some trendy influence, it is a phenomenon that drives me to despair sometimes.’
+         `,
+        right: `The world will always permeate the language of poets, but since the rise of the web, something has changed. There used to be a kind of delay in contact, and also it happened only by invitation – through the newspapers, TV, during dinners with friends, in the pub, at school or on the streets. `
+      },
+      {
+        left: `Now that world is constantly available, at your fingertips, ready to be consumed in real time and acting intrusively when left unattended for too long. `,
+        right:`The world reveals itself through the screen, like a party crasher who immediately starts overbearing the party. And from all these screens, from the traditional to the new, language can be heard. In another comment Van Der Graaff describes a snapshot of that world and how it entered his poem: In this case, sentences from a episode of MTV Made invade the intimate scene between two lovers. The trivial words speak to me of a world of desire and tragedy. For example, in the concluding scene of the episode, a boy says to a girl:
 
-What opportunities exist only on my own path?`,
+“I want you to feel free again.”` 
+      },
+      {
+        left: `Perhaps it is a gesture of kindness but the girl doubts his intentions. She suspects he has a hidden agenda and says: 
+        “what a good excuse.”
 
-        right: `Can growth happen without visible achievement?
+These are no trendy phrases to me. The imperative “play it cool” is pretty creepy if you think a bit about its implications.
+Someone who always wants to play it cool, could look at everything they see in the world and say “what a good excuse”.`,
+        right: `MTV Made is a reality show – the hybrid genre in which one never really knows what is ‘real’ or what has been scripted and in which the distinction between the two has become irrelevant. 
+What’s more, in the case of MTV Made, ‘reality’ is played out by teenagers (people who by definition are not what they are to become). They are ‘made’ into something they are not themselves. The Wikipedia-page of the program reads like a poem: 
+‘Selena is made into a surfer chick. / Richard is made into boyfriend material. / Abby is made into a hip hop dancer. / Christian is supposed to be made into a football player, but refuses to listen to his female coach and quits.’ And so on for another 280 lines, one for each episode.`
 
-There is no single correct schedule for becoming myself.`
       }
     ]
   },
@@ -837,23 +1094,32 @@ There is no single correct schedule for becoming myself.`
   story15: {
     pages: [
       {
-        left: `Social interaction does not necessarily produce genuine attention.
+        leftTitle: "40: A Fictitious Smartphone Essay on Friendship",
+        left: `Since the internet time and space have changed. Everything is close, so nothing is close. Everything moves fast, so nothing lasts. More and more of life takes place in non-lieux – places that aren’t real places, places without history, places that can’t be pointed out on a map, which lack in identity and for ever hold you in transit, a commuter or transferring passenger.`,
 
-We can communicate constantly without feeling connected.`,
-
-        right: `The quantity of interactions cannot describe the quality of relationships.
-
-Attention cannot always be measured by how often someone responds.`
+        right: `Social media are non-lieux like that and that’s the reason why the cement holding connections between people together, holding friends together, would be crumbling. ‘Social media’ can’t be pointed out, can’t be traversed, there’s no landscape to longingly watch rushing by as you’re on your way there.`
       },
 
       {
-        left: `What was I hoping someone would notice?
+        left: `It takes no time to get there and that shouldn’t be understood in a positive way, no, it rather signifies how time collapses, which makes all meaning disappear with a hush. Proximity means nothing anymore. And when proximity means nothing anymore, because everyone is always close, then time itself will become weightless, meaningless, because we never spend any time with anyone anymore. Who knows you your whole life? We rush from one friendship to the next with the same ease as we switch from one job to the next.`,
 
-Did I communicate my needs?`,
+        right: `That’s what I read, sort of.`
+      },
 
-        right: `Can I distinguish loneliness from being unwanted?
+      {
+        left: `My smartphone is in my hand. It is a space shared with dozens of people,
+or whatever you want to call them. It is a school yard, panopticon, fence, hangout, campus, city center, house.
 
-I can acknowledge loneliness without defining myself through it.`
+A kitchen table.
+
+The professors pronounce their doom for us, sitting at the kitchen table. Camera on.`,
+
+        right: `We’ve lost our ability to talk, we don’t know each other anymore, man has turned into an animal, while he was so productively working on his own civilization (ha ha). No one is able to keep his attention on a conversation for more than a minute anymore, is what they say. The smartphone is guilty, they say. The smartphone drives a wedge in the friendly treatment, in the truly friendly treatment, the treatment of true friends, not the phony connections that dress up in fancy (or ugly) words as old as the middle ages. The smartphone is smart to yield so much money, otherwise it would have been banned already a long time ago.`
+      },
+      {
+        left: `I try to remember conversations I supposedly had before and now miss out on. I had the school yard, the city center, for a short while I even had a local hangout, and the friend-of-the-house-house. There was talking and eating, drinking, dancing and kissing. There were jokes being made: word jokes, bad jokes, inside jokes. What conversations were left behind there, which got lost?`,
+
+        right: `I can’t remember and I don’t have to. It is a well-known fact that the conversation we are mourning over is the conversation at the kitchen table, where everyone tells how their day went, one by one. A stringent, although not necessarily wide-spread norm, the holy norm of the higher middle class, a WASP-like utopia born in the nuclear family, one that I know of only through American TV-shows.`
       }
     ]
   },
@@ -865,25 +1131,65 @@ I can acknowledge loneliness without defining myself through it.`
 
   story16: {
     pages: [
-      {
-        left: `Performance culture encourages endless self-improvement.
+      { leftTitle: "SHADOWBOOK",
+        left: `April 7, 2015 
 
-The self becomes something that must constantly be developed.`,
+Some people aren’t good at learning, I’m not good at working, I said. At that time I didn’t understand that order effectuates freedom. I still had to learn how to create order, while showing off, saying I wasn’t any good at working. You should never show off with whatever you’re no good at. Or whatever you don’t have. People who boast about their poorness, poor people who. Poorness doesn’t make you rich, but unhappy.
+  The repetition of the workingman. You think you’re trapped in repetition. Trapped, though, is the one who believes in the poorness of freedom – `,
 
-        right: `The pressure to optimize the self can make rest and imperfection difficult to accept.
+        right: `no, the freedom of poorness.
 
-When does improvement become an obligation?`
+It’s like this: You are supposed to conform to society’s expectations out of free will. That can be deemed problematic,or you could just do it. Do it goddamn it, act like you have a free will. Then you are free and able to do as you please, but that which made you free – meaninglessness – deprives freedom of its meaning.`
       },
 
       {
-        left: `When did I associate achievement with worth?
+        left: `I once thought: to be famous at 27, or goddamn it, have a child at 27, welcome a civil life at 27. Being dead and living on. Then you turn 27 and think nothing. Repetition becomes necessity.
 
-What would enough look like?`,
+Now
+..
+.
+.
+Reveal the secret.
+Cave beast no cave.`,
 
-        right: `Can I recognize a life beyond productivity?
+        right: `3 hrs 
+Lights off, spot on. In your head. Then the night dissolves into factors. An exploding sun. Faces and their riddles, forgotten names, tasks, to-do’s, toodooloos.
 
-My value does not have to be earned through constant achievement.`
-      }
+Say I find an envelope with a 100 notes of a 100 euros. What could be a situation in which that happens? A shoot-out, the pursuee loses an envelope from his backpack. No, you’ll get shot yourself. By the side of the road, in the grass? A body in the ditch. If you keep it, your life won’t be certain.
+Money laundering, buying real estate. You know you’d bring it to the police. You used to think you wouldn’t, but you would. What do rewards do these days?`
+      },
+      {
+        left: `100×100 euros changes everything. But realities are slow and indescribably detailed.
+
+3 hrs 
+Every living creature in this world dies alone. Repeat X times. I thought: ‘All creatures die alone.’ Who cares? Well, ‘every’ surely is something different from ‘all’. Every creature, that’s them, one for one. ‘All’ means: who cares who they are. And they live, apparently, every living creature lives in itself, they are living creatures that die, which is worse than all creatures, dead or alive. 
+`,
+        right: `In this world – we can skip that, in my opinion, because outside of this world we don’t know a thing. This world, our world, the world of Our Father, but without him. Alright just leave it, so we don’t need to argue about aliens, or the dead, or zombies, or gods. It would only impair the discussion.
+Whether it’s true I don’t know of course. What do we know about all creatures, every creature in this world? Sometimes I imagine that scientists will discover that plants have feelings, or to be more precise: feel pain.
+Some animals can feel pain, we know that much: mammals, and other species with complex nervous systems. Who cares.But what if all living creatures (the dandelions and the apple trees and the
+ `
+      },
+      {
+        left: `blades of grass and broccoli, potatoes, and so on and so on), if all that lives can feel pain, in other words, is in pain? Add up the numbers. Can humanity, can every living creature in this world live, knowing all the pain they inflict on the trees and the plants, on vegetables and flowers? It would increase the amount of pain in the world with the power of a billion-billion-trillion. Wouldn’t we collectively impeach ourselves and just call it a day? Or would we think: we all die alone anyway. My zombie called: ‘When I died, there was no one around to see it. I died all alone. It’s fine.’
+        `,
+        right:`3 hrs 
+I lie in bed, a magnet: the sun pushes me down and up in one go. Or is it dark already and is gravity breathing? The mattress vibrates beneath my body; the vibration lifts me up. But the air above me is heavy and doesn’t want me. It’s gravity alright, too light and too heavy at the same time. The same goes for my eyelids. You need to keep the lid on, don’t squeeze, but ease. There’s a pulley on my eyelid, it starts to move on the vibrations of gravitational forces. Beneath me, glistening listicles.`
+      },
+      {
+        left: `Now it’s the ears that vibrate, but because I want them to. I want to hear. Footsteps in the hallway, one after the other, one in front of the other, step, step, don’t stop, it’s kitty cat. As long as I’m not dreaming it will be the cat and not a zombie. A living cat vibrated into being by my ears; it walks across the hallway, paw by paw, I hear how she pushes the door open with her head, winds around it into the room, stops, braces herself. Then the hearing stops and I start feeling. Paws on my body, she pushes me down, into the mattress. Steps of paws. The magnet turns and sucks itself onto me. The weight of a living creature, or I don’t know, she’s dead, the kitty cat. She died alone, but as long as you’re not a zombie, you’re alive.
+`,
+        right:`5 hrs 
+Trying very hard not to think of the other ones. Not to think at all. Of course, I still think, but not of the deceased at least. Name all the names of all the friends of your children – no, the children of your friends. Peeta, Teddy, Peeta, Teddy, Dan, no Stan, twice Luke. Name the names of the pets of the children of your friends. Teddy again. Teddy, Teddy, Teddy. Bamse. I follow Bamse’s steps on my body, she’s trying so hard. Where did Teddy come from? Pets, children, because further back: Bamse. The door closes, the little head, the step of the paw in the hallway, the magnet, the sun. It’s correct.
+`
+      },
+      {
+        left: `Then I see a someone, who is it? What’s he doing here? There are no steps to follow back. It’s Aaron, he’s drinking and he says: I accept chaos, because acceptation means neutralization. The joy! Logic breached itself, it means sleep is nigh. I keep calm and look at my subconsciousness. I enjoy the sight of it. There they are, my subconsciousness and me, both existing at the same time, and mutually exclusive too.
+`,
+        right:`
+        
+        
+          The sun dies in the shadow.`
+        }
     ]
   },
 
@@ -894,24 +1200,106 @@ My value does not have to be earned through constant achievement.`
 
   story17: {
     pages: [
-      {
-        left: `Online groups create visible boundaries that make inclusion appear measurable.
+      { leftTitle: "A Small Organic Banana: Phonophilia in 12 Scenes",
+        left: `1. 
+‘The Big Dipper!’
+With one hand he let go of the wheel of his bike and he pushed his index finger into the sky above. ‘Your phone number resembles the Big Dipper!’
+I hadn’t the faintest idea what the Big Dipper looked like, but hey, I was sixteen, it was 4am on a Saturday night and the boy I was riding home with compared my phone number to a constellation of stars. It was almost the same as reciting a love poem.
+I can’t remember whether he ever called me but since that moment I do recognize the Big Dipper without hesitation. 1-9-6-4-8.
+`,
 
-Membership becomes something we can see.`,
-
-        right: `Digital group membership is only one aspect of a relationship.
-
-The boundaries of a chat do not necessarily define the boundaries of belonging.`
+        right: `2.
+This was a time when phone numbers consisted of just five digits (in the villages surrounding my home town they even had just four), which you learned by heart like a mantra. Whispering the numbers to yourself seemed to bring the boy closer, as if he came to life by your breath. Now I don’t even know my lover’s phone number by heart. Sometimes I start to practice, just in case of emergencies, trying to make it into a little song like I used to. But emergencies are too rare an occurrence to actually remember the sequence.
+I’m not nostalgic when it comes to phone numbers, not even when I think about the romantic practices that will never take place again.`
       },
 
       {
-        left: `Does belonging require inclusion in every conversation?
+        left: `Like the other guy who went through dozens of pages of the Culemborg phone book, trying to find my number. We were registered under my mother’s name, which he didn’t know. He did know my address, so he traced line after line, page after tissue paper page, until he found it. And could call me.
+That was twenty years ago and everything about the situation has changed. Not too long ago, you could say: just go online and type the person’s address in a digital phone book and there it is, that is the number you are looking for. But who uses a digital phone book? Who even has a landline phone that is registered in such a database? Who even has a landline, period? And why would you want to look up a phone number anyway? It’s awfully `,
 
-What relationships exist outside this digital space?`,
+        right: `obtrusive to just go and call a girl, why don’t you just add her on Facebook and start a chat?
+      
+  `
+      },
+      {
+        left:`3. 
+The other person is so close, a few clicks and there he is, that the game of longing and seduction is lost. That is, at least, what the philosophers say. Byung-Chul Han describes our time as being characterized by a constant availability of everything and everyone: ‘Unmediated enjoyment, which admits no imaginative or narrative detour, is pornographic.’ A boy who traces the Big Dipper in the starry night so as to remember your phone number – that’s the real thing. Chatting away on Facebook while scrolling through hundreds of pictures – degeneration.
+Surely, desire in the age of Facebook can just as soon take on the guise of obsession, which might then from one day to another, through overstimulation and`,
+        right:`and unending nourishment, turn into immediate boredom. There is no quest anymore, no fear of the other not knowing who you are, no absence. The other is always within arm’s reach, ready to be scrutinized from every possible angle – you can read the articles he reads, listen to the music he listens to, get to know the people he knows.The distance to the object of desire has never been so short and that’s precisely why true love and lust diminish. In her sociology of love, Why Love Hurts, Eva Illouz describes the feelings one might get from a Facebook-chat as fictional, since there has never been a ‘real’ interaction. Moreover, the person on the other side is ‘virtual’ and in the end remains ‘absent’ and ‘non-existent’, and therefore somewhat
+         `
+      },
+      {
+        left:`phantasmagorical.
+For there to be something like ‘true love’ distance is required, says Han, something you cannot grasp, cannot see, something that makes you sense what the other is, namely: an other. ‘Not enjoyment in real time, but imaginative preludes and postludes, temporal deferrals, deepen pleasure and desire.’ Such imagination however, is fading, and so-called image culture is to blame. All of the pictures, emojis, videos; they’re in your face, digitally produced, and therefore literally without a negative. This genre, Han writes, ‘belongs to the order of liking, not loving’.
+`,
+        right:`4.
+Drawing the Big Dipper in the night sky, isn’t that the ultimate image –wordless, loaded, a composition of light and darkness – the last thing to compare to a love poem? Can we even keep up the difference between the ‘real’ and online? Medium and reality have become so intertwined on all levels – whether it’s language, perception, our senses – that divorcing the two is a fiction in itself, more fictional, I’d say, than feelings aroused by a virtual person.
+The world is constantly shifting on all these levels, is what the protagonist from Ben Lerner’s novel 10:04 would say.For him, the city has already been drenched in an extra layer of meaning for years, a layer that originates in his smartphone. `
+      },
+      {
+        left:`He states rather matter-of-factly: ‘As I read I experienced what was becoming a familiar sensation as the world was rearranging itself around me while I processed words from a liquid-crystal display.’ Messages about love, suffering, life and death reach you through this blue-lighted screen, but that doesn’t make them less ‘real’ than a rendezvous arranged without using a device.
+Those messages are read, first and foremost, because whoever would call anybody anymore? In that sense the world is built up more and more from language, rather than from images.`,
+        right:`5. 
+A couple of years ago, I spent a summer on my iPhone, which through various social media brought to me the object of my desire. My coincidental geographical location didn’t matter. The iPhone was glued to my hand, even if I crossed the border. At an ever-increasing pace I exchanged messages with J., on Twitter, on Last.fm – a website for keeping track of the music that you listen to – and Facebook, text message, WhatsApp, and, for months on end, via the digital Scrabble app Wordfeud.
+How does something like that start? Well, you follow each other on Twitter and read along as the other’s life unfolds on your timeline. A funny comment is followed by a direct message, you give a clever riposte,`
+      },
+      {
+        left:`you Google one another, you read up on him so to speak, start to write just in keywords so as to get one more reaction, the messages shorten instead of lengthen, and within a few weeks a construction of idiomatic words, sentences, allusions, written sighs and dots is erected. Would philosophers such as Han and Illouz ever have experienced such a truly mediatized love affair?
+`,
+        right:`6. 
+I’ve never been good on the phone. Calling a boy?! Forget about it. Fortunately the smartphone is a computer that happens to have a call function. Chatting is more important, whether it’s through WhatsApp, Facebook or Twitter.
+In that way the phone is still a junction that makes love possible, as it’s always been. It can even become the personification of the loved one, with all the pain that entails. The landline at times could seem like a hostile entity, not ringing as it was, while the boy had done so much as compare your phone number to the Big Dipper. 
+`
+      },
+      {
+        left:`The plump appliance that was shared with family or housemates was located in a cold hallway and its line was always too short. You’d press the earpiece, which to be honest was of grotesque proportion, to your ear but the harder you pressed, the longer the distance between you and him seemed to become.
+In his 1930 play La voix humaine, Jean Cocteau tells the story of a woman receiving a break-up call: on the other side of the line a man puts an end to their relationship. I always associated those kinds of impersonal ways to break up with the cell phone, but apparently that is not correct. The cell phone does seem to make the humiliation worse, because there is the option to use nothing more than a text message.`,
+        right:`To the woman on stage the distance produced by the phone call is enough of a humiliation. She longs for physical interaction: ‘You used to see each other … One look could make everything alright, but with this device what’s gone is gone.’ Slowly, she wraps the phone line around her neck.`
+      },
+      {
+        left:`7. The telephone has always brought pleasure, too. The Hungarian writer from the interbellum period, Dezső Kosztolányi, describes the morning ritual of his marvelous hero Kornél Esti: ‘In the morning when he woke up Esti had the telephone brought to him in bed. He put it by his pillow, under his warm quilt, like other people put the cat. He liked that electric animal.’
+The electric animal in Esti’s bed is a landline, of course. The smartphone has even more going for it to become a lover itself; it’s always there with you, it lies in bed on the pillow besides you,`,
+        right:`it nestles in your pocket, ready to vibrate, right next to the loins. It’s like a child for whom you develop a sixth sense, you keep track of it from the corner of your eye and when it drifts off out of sight you follow up on all the regular spots to find it again, quickly.
+Yes, it is like an animal that is caressed, that is nourished, an electric animal that you turn about in your hand, just to feel its contours and the possibilities that are contained within it.`
+      },
+      {
+        left:`8. 
+Telephonic love rises to a peak in Spike Jonze’s film Her. Theodore develops a truthful romantic engagement with his operating system Samantha. This is not a dystopian movie (at least not to me) – rather it shows that love for a system that has all the characteristics of a human being, except for physicality, is human love. Who would ever dare to call Theodore’s feelings fictitious? And the relationship with Samantha as ‘virtual’, ‘absent’ or ‘non-existent’? Her tells us about programmatic love.`,
+        right:`The first time that I felt my phone turn into a substitute for the one I loved, or rather turn into the centrifugal point of my desire, was with K. I met him at a party, stayed the night in his apartment in the middle of town, and spent the following days terrified that I would stumble into him unprepared, or, even worse, that I would never see him again. I didn’t have his phone number; something like social media was still budding somewhere on the web that required calling in through a landline. After a couple of days living in the negative, to paraphrase Han, I wrote him a letter. ‘I’m terrified of stumbling into you unprepared, or, even worse, of never seeing you again.’ I signed it with my mobile number, left it in his postbox and began waiting.`
+      },
+      {
+        left:`The mobile phone I owned back then, eight years before my iPhone-driven summer of lust, had a two-color screen and enough memory to store five text messages. I copied some of the messages that K. sent me in a text file that over the course of the years has disappeared in the quicksand of my hard disk. I can’t remember the words, although language was all we had. The most important were the punctuation marks, the difference between one, two and three dots. K. was the one who taught me how to desire in 160 signs. We only met two or three times after that night, but it didn’t matter. My phone was K. I liked the electric animal.
+`,
+        right:`9. 
+Complaining about new technologies has always happened. Already in 1900 the Dutch writer Louis Couperus, in his novel The Hidden Force, had Eva complain about how the telephone killed all the fun: ‘people no longer saw each other, they no longer needed to dress up or get out the carriage, since they chatted on the telephone, in sarong and linen jacket, and almost without moving’.
+A new technology takes away another scrap of our humanity, until there is nothing left. We don’t even need to dress up – see how civilization erodes! Another more tragic example comes from the story ‘The Sandman’ by E.T.A. Hoffmann, which is from 1816. Nathaniel falls in love with Olimpia, whom he sees only from far away.`
+      },
+      {
+        left:`What these stories tell us is that technology which becomes too human makes us less human ourselves. But what if Nathaniel would have tried to talk to Olimpia sooner? Wouldn’t he be able to continue feeling a deep, truthful love for her? Isn’t it the closing of the border between the technological and the human, between distance and nearness, between death and love, which finally results in the downfall of Nathaniel? Whoever saw Her has to admit that such borders are more porous than we might have previously thought. By the way, their programmatic love doesn’t end well either. Seduction and desire, only rarely do they get a happy ending. Technology has nothing to do with that.
+`,
+        right:`10. 
+Am I another pathetic nutcase if I describe my phone as the substitute of my lover? I don’t think so. Technology has always been inextricably connected to humans and human relationships. That is not to say that it always leads to some kind of progression. As Ben Lerner puts it, something happens in the balance of things which makes the world rearrange itself. The device in your hand, against your thigh, on your breast and in your purse is an integrated part of your being. Sure, it’s a machine, a robot, but to quote Nathan Jurgenson, ‘it is still deeply part of a network of blood;`
+      },
+      {
+        left:`an embodied, intimate, fleshy portal that penetrates into one’s mind, into endless information, into other people’.
+Embodied, intimate, fleshy: might the smartphone channel desire and pleasure after all, let phonophilia bloom? Isn’t it possible that the wordiness of mobile communication, the ongoing practice in the use of the written word, turns out to be precisely the savior of the game of seduction? My summer of iPhone lust made me realize that real time pleasure can actually transcend the genre of ‘to like’. Whereas K. and I had played checkers, the game that started with J. took on the complexity of chess. The transition from text message to Twitter meant a transition from 160 to 140 signs, from paid to free, from five messages each time to fifty.
+`,
+        right:`LLAMA. LEGS. STIPULATE.
 
-        right: `Can groups exist without rejecting outsiders?
-
-I am more than the spaces to which I have access.`
+By playing the game – the one of Scrabble and the one of the direct message – we taught each other the art of seduction, I can’t call it anything else.
+Or, maybe. The art of titillation.`
+      },
+      {
+        left:`11. 
+Smartphone sex doesn’t have a lot to do with porn or webcam sex. The latter is a matter of imagery, the former of language. In the imagery of webcam sex there is no negative, as Han would have it, everything is exposure, pornography. In direct message sex everything is language, everything is dots, everything is wordy sighs and groans, everything, everything.
+‘For a year already I hadn’t had any telephone sex,’ writes Arnon Grunberg in a column. ‘I texted my girlfriend: “Shall we have some telephone sex? Tomorrow or tonight?”’`,
+        right:`She’s fine with it, but it won’t take off. ‘After a while she said: “Hold on, I will get a banana.” I heard her go down the stairs, opening and shutting cupboards. “What kind of banana is it?” I asked. “A small, organic banana.”’
+This makes me laugh. Whoever would think of calling in the first place? Try to imagine however that your lover sent you a message, a written one, through the private channel of a public microblogging service: ‘A small, organic banana.’ Doesn’t it sound like poetry, the poetry of lust?
+12. Love is, as Han says, seeing the other as other. But also: seeing the otherness in what the rest of the world deems merely normal.`
+      },
+       {
+        left:`My phonophilia romances all ended badly. I was left with dozens of messages and broken off Scrabble games. I misunderstood the words, I didn’t know how to play the game at the top level. Language can be dangerous. Like love, like a love poem.
+`
       }
     ]
   },
@@ -923,24 +1311,47 @@ I am more than the spaces to which I have access.`
 
   story18: {
     pages: [
-      {
-        left: `The pressure to experience everything can make voluntary absence feel like deprivation.
+      {leftTitle: "SUBLIMINALITATIONS",
+        left: `The daydream is repetitive like a gif. Also, it is sublimation. It creates a parallel world in which you simultaneously live another life. Isn’t that a pretty way to ensure immortality? Sublimation means that the daydream strikes a balance between rationality and emotionality. There you have me: someone who rationalizes their emotions away into a daydream, always away, always repeating. Sublimation is my middle name.`,
 
-Rest becomes something we must justify.`,
-
-        right: `Staying home may appear like missing an opportunity rather than making a meaningful choice.
-
-But absence can also be intentional.`
+        right: `The architecture of the dome instigates certain mechanisms of behavior: daydreaming, repetitive movements, humming the same song over and over. It is all self-contained. It never leaves the feedback loop of me talking to the ghost of you and onwards, backwards to me again. When the loop turns outwards, from the center of the dome to its edges, beyond the position of the camera, other mechanisms appear; tweaks, sweet little playful ways to go about things. Social steganography, the digital variation on Poe’s purloined letter. Teenagers who share YouTube videos with covert messages that others, parents or teachers, don’t understand. Me sharing book covers and photos of pages, quotes and blurbs`
       },
 
       {
-        left: `Did I choose to rest?
+        left: `(I share them for you, not with you, as much as I would wish to do so). Instead of keeping a secret, the secret is hidden in plain sight, packed up in an update and posted for everyone to see. All in the hope that the other is able to decipher the message. Whether they can, is the uncertainty that comes with cover.
 
-Why did my decision begin to feel wrong?`,
+Not everyone understands the post, thank heavens, they’re not supposed to! Whether it’s a song, a poem, a witticism or a phrase, they don’t know that they don’t understand, that they miss out on something. `,
 
-        right: `Can I enjoy an evening without comparing it?
+        right: `It’s always also just a song, poem, witticism or phrase. It’s encryption in public. Sure, this would count as an adaptation of behavior, but in a highly individual way. I like that this sharing has nothing to do with the accumulation of meaningful data about me. Nothing will be done with my highbrow literary references, let alone with the references whose meaning is hidden for everyone but me and, hopefully, him. You are the only one to understand.
+The form that captures such sublimation most significantly now is the subtweet. We need to talk about the subtweet. The subtweet is like a literary manifestation of sublimation on Twitter, where ‘literary’ is meant as: double-edged, ambiguous, complex.`
+      },
+      {
+        left: `A way of going public with a message that keeps its most important meaning hidden in plain sight. ‘Sub’ of course means multiple things: something is below the surface of used words or images or references, and it is there that the true meaning of what is being shared is to be found. You say something right before the all-seeing eye, but it’s a performance meant for the in-crowd, maybe even just solely for your private eye itself, for him. When it comes to the subtweet this hidden meaning is mostly negative, because, let’s be honest, the subtweet usually hits below the belt, is directed at someone who’s on the receiving end, someone who’s being set back. Someone is being set back publicly, but you can’t blame the one doing it because it all
+`,
+        
+        right:` happens under cover.But perhaps the subtweet isn’t only directed at someone who’s at the receiving end, the one who sent it might be on the receiving end just as well. I may want to be on the receiving end myself, on his receiving end. And to make that happen, to make myself available for his receiving end, I put him on my receiving end first. I talk to him without talking to him and pray that he hears what I say. I hope that he who’s on the receiving end of my subtweet cracks the code on first sight and knows that the message is for him.`
+      },
+      {
+        left:`The subtweet as an act of love. It can happen.
 
-Choosing not to participate is also an exercise of freedom.`
+The subtweet stands in a tradition of secrecy, of stealthy signs and meaningful glances and everything that has to do with seduction and desire, with daydreaming and flirting. It stands in a romantic tradition of one-way traffic that is not so much out to get an answer – although, sure, yes, please – but would give an arm just to be heard and understood, just to reach the intended receiver, all the while hiding in plain sight. Still, you are (I am) protected from the backlash of your (my) own actions.
+
+The subtweet, act of love, is a compliment.`,
+        right:`Repetition is the mark of both the lover-at-a-distance and of those who live in exile (both are me, not you). They (I) feed off of a sublimated emotional reliving of a past or hoped-for future that can have a physical manifestation, but mainly exists in the head as a mental phantasy, also known as the daydream. Did I say love-at-a-distance? If it is love, it is love for myself, which indeed travels a long distance, bouncing back and forth in the dome, traveling through other eyes before returning back to me, gazing at myself, pleased and pleasantly.
+        `
+      },
+      {
+        left:`Constant repetition might look like a drag, but it is what characterizes our concrete lives. Although that’s not the point. Repetition is also repetition of that which is given in a human life. You’re never a new person with a new life, you always start out or end up in a place that already exists, with something, in other words, that has to be repeated. `,
+        right:`And at the same time the repetition of a given is also the first step towards something new. Or well, not the first step – there’s never a first step – but through repetition minimal shifts can occur and precisely those shifts make change possible. Not every change happens with a leap, sometimes it’s rather a matter of repeating the same movements over and over again, without seeing how they change, minimally.
+
+I don’t know if I believe those words. The reflection that occurs through the eye, through the camera, that creates the distance to yourself which allows you to watch yourself as if you were an object –`
+      },
+      {
+        left:`in the end, an impossibility – may seem to be the first step towards something like self-realization, but the step immediately comes to a halt. It’s a step, so to speak, that never turns into a leap. Maybe we (I) don’t want it to. We start to notice possibilities unfolding themselves in the repeated gestures but we do not take action, since keeping possibilities open is sometimes more beautiful than having to deal with a possibility-come-real. It would in effect lose its quality of the possible, we would have traded in excitement for the boringness of reality.
+My personal, sublimated panopticon doesn’t cause fear or vertigo but rather excitement, maybe breathlessness, but only as long as it’s held out in the realm of the possible.`,
+        right:` The daydream or the phantasy that shows itself through actions performed for an imaginary camera is a way to hold on to the movement made in the direction of a leap, precisely because the one who’s watching is no god, and also not necessarily someone who befits you, but rather someone, just anyone who gives you a feeling of affirmation, who gives a fuck.
+
+I took distance, I glanced in the abyss, and there you have me, breathless and excited. The leap is yet to come (never to come); for now I move ever so little, quietly, and repetitively.`
       }
     ]
   },
@@ -952,24 +1363,31 @@ Choosing not to participate is also an exercise of freedom.`
 
   story19: {
     pages: [
+      { leftTitle: "40: A Fictitious Smartphone Essay on Friendship",
+        left: `Idea: a plug-in or app called ‘Ranking Your Friends’, which based on your social networks puts all your friends in order, 
+the order of importance, status, seniority, whatever you wish.
+
+Undoubtedly such a thing exists already. I once saw a Facebook app that visualized the mutual relationships of all your connections and, oh, how great it felt when it turned out that for one of my friends (10) I was in the center of everything.
+
+It exists, no matter what. `,
+
+        right: `The algorithmic ordering of the feed as you see it when you’re logged in puts your friends in order all the time.
+
+That’s nothing more than the result of the game ‘Ranking Your Friends’, a game that has everyone hooked and which we keep playing over and over. Who do you see, who don’t you see? Every action is a move in the game, whether you want to play or not. The algorithm don’t lie.
+In this way, the most successful friends turn into the least forgettable ones. Although, when you’re a nobody in real life – someone whom no one will think of by themselves – then at least online you can keep the memory of yourself alive.
+`},
+
       {
-        left: `Digital archives present selected moments that may be mistaken for complete lives.
+        left: `I’ve heard say that ‘there is status updates, but no friendship updates.’ I didn’t immediately understand whether it referred to status
+updates put on Facebook or updates in your actual status – your salary and your prestige and everything that tags along: the social circles you move in, jokes you make, what you eat, where you go out – that leave your friends hanging. The friends don’t update along but are left behind. Update into obsolescence. 
 
-Every archive is shaped by what is included and excluded.`,
+‘Sorry, drinks are calling.’`,
 
-        right: `Selection and omission shape the stories people tell about themselves.
+        right: `Maybe there’s no difference. If a status is updated ‘in real life’, you can see it doing the same on the social networks: the meter starts to
+count, first a few are added, then handfuls, dozens, hundreds at once. In this violence of the masses the old friendships are rendered invisible, they will always succumb to those with greater status.
 
-What remains invisible can be just as important as what appears.`
-      },
-
-      {
-        left: `How much of their lives am I actually seeing?
-
-Who selected these moments?`,
-
-        right: `Am I comparing a curated archive to everyday reality?
-
-What remains unseen can be just as real as what is displayed.`
+This other sort of status update can just as well be regarded as a friend update. People need to be tagged in pictures, a little box circumscribing their faces.
+`
       }
     ]
   },
@@ -981,24 +1399,64 @@ What remains unseen can be just as real as what is displayed.`
 
   story20: {
     pages: [
-      {
-        left: `Partial information can create an impression of certainty.
+      { leftTitle: "40: A Fictitious Smartphone Essay on Friendship",
+        left: `A friend is someone whom you want to treat as a friend, that’s about all one can say about it. Tautological definitions are a sign that nothing ever really changes and this one indeed sounds like it’s coming straight out of Aristotle. ‘Virtuous is what a virtuous person would do, given your situation.’ A friend is someone whom you treat as a friend.`,
 
-We interpret absence through the information available to us.`,
-
-        right: `The visibility of an event does not reveal the decisions behind invitations.
-
-Not knowing is different from knowing that we were rejected.`
+        right: `Still, tautological definitions are in themselves good definitions. They function; they immediately conjure up what that might be, who that would be. And they can’t be reversed. A beneficial situation doesn’t turn someone into a virtuous person; someone who is friendly with you isn’t by definition a friend.
+        
+        The follow-up question must be: how do you know whether you want to treat someone as a friend? What does the friendly treatment convey? This expediently leads to the issue of the demarcation criterion, as is usually the case with ‘What?’-questions.`
       },
 
       {
-        left: `What evidence suggests they forgot me?
+        left: `The demarcation criterion I’ve used the most – although I must admit that the last time I needed it lies far away in the past, so far away
+that the corny joke comes back to me: ‘the last time I had sex the sax was still hot’ – anyway, this particular demarcation criterion was to be employed as follows. Imagine this sex/sax leads to conception, then what do you do? Very rarely have I thought: let it come, we can handle this; more often I thought: let’s get rid of it, we’ll survive. If panic flew through my chest, I knew well enough. Leave and never look back.`,
 
-What would I learn by asking directly?`,
+        right: `Sex doesn’t necessarily lead to friendship. What is friendship’s demarcation criterion? I think it’s this. Imagine the doorbell rings in
+the middle of the night and the person who’s ringing needs you. What do you do? No – what do you think? You treat as a friend those who are allowed to ring your doorbell in the middle of the night.
 
-        right: `What alternative explanations could exist?
+If I try to reverse this scenario, I begin to doubt; whose doorbell would I dare to ring? The demarcation criterion isn’t reversible either.`
+      },
+      {
+        left: `What I don’t believe in is this: the number 150 that is supposed to be the natural maximum number of friends. This number is – no surprises there – based on ideas about prehistory and hunter-gatherers, and would apparently be applicable without any problem whatsoever to neighborhoods, schools, Facebook feeds, weddings.
 
-I can seek clarification without making rejection my starting assumption.`
+How does it help me to know the size of the groups in which our forefathers moved across the steppes? I want to know how I can prevent
+loneliness from entering right now, entering me through the open window, through my phone, from the depths of my memory, prying from the piles of books and magazines around me.`,
+
+        right: `I’ve counted them. They amount to forty, rounded up. Of this forty there are five who I am sure would count me, if they counted. Of the other thirty-five there must be ten who would at least consider me.
+
+The rest I consider to be my collection of personal favorites. No one has to know who they are. On good days they are a bonus, on most days they provide me with the sadness of non-mutual indifference. I imagine that you get one friend every year and then one friend less every year. When you reach eighty, you die.
+`
+      },
+      {
+        left: `Slogans for friendship. Here’s one, for or against: 
+
+‘Two powerful men being friends is an inevitability. 
+
+Two powerful women being friends is a conspiracy.`,
+        right: `What this slogan writer doesn’t understand is that friendships are always a conspiracy, whether they are between men or between women. We swear loyalty to each other, with blood and spit and our pinkies hooked.
+Nothing is more delightful than to be part of a conspiracy. 
+
+As soon as you’re kicked out of the union you’ll know why. It will be like sitting in a room with noises drifting in from outside, but only hearing one side of the conversation: ‘Running a little late, don’t wait for me.’`
+      },
+      {
+        left: `It is said that women talk and men do stuff together. Whether this is true I don’t know. I have talked a lot with friends and girlfriends, but
+rarely without doing something at the same time. Usually drinking beer or eating, but still.
+
+Doing stuff, that means doing something which elongates time. A dinner has a certain duration and when you eat dinner together, you will have spent a part of the day together. Talking also takes time, but if there’s nothing to measure the time by except for the words that fall out of your mouths and disappear again immediately, nothing will ever solidify.
+`,
+        right: `I’ve always thought it was strange when grown-ups talk about ‘my best friend’. That was a thing in primary school; in some cases it was a tool for negotiating. In secondary school the best friend was elementary for survival. But continuing on with ‘best friend’ after twenty, twenty-five is sad somehow. Why? Am I perhaps just jealous because I wanted to be that person, am I disappointed because someone else turns out to be more important than me? Is there actually nothing I want more than for someone to point me out and say: ‘that one over there, that’s my best friend.’ Or is it because I don’t have a ‘best friend’ anymore myself since I’ve decided that ‘best friend’ is a childish, claiming, hurting, morally doubtful hierarchical title?`
+      },
+      {
+        left: `Is it because I’m reminded of my own best friends, that chain of ladymaids, those I never see again, whom I have shed like feathers, or with whom I have fallen out of grace myself without ever knowing why? Or is it truly because the epithet of ‘my best friend’ echoes the hit parade? The figure of ‘the best’ automatically casts a shadow behind itself on all the lesser ones, and I think that all people are equal. Except perhaps myIt is said that since Facebook the term ‘friend’ is subject to inflation. Another completely nonsensical belief based on nothing. Like anyone really thinks that a Facebook-friend is a friend, a friend according to the demarcation criterion, however you define that.
+`,
+        right: `It’s hubbub, just like the idea that 150 is the natural maximum to the amount of people that you can tolerate around you. ‘Friend’ is a word as strong as an oak, with roots going way back down to the middle ages. Just like the word ‘like’. It will survive a little thumb, really, those
+words don’t need our protection at all. Opening a Facebook or Twitter account might be seen as a life changing event, by the way. 
+        
+How many friends do you lose and how many do you gain? More than two, I reckon, plus and minus.`
+      },
+      {
+        left: `More than half my life ago I met Anna. I was one grade ahead of her, but she transferred from another level and stayed back for a year, so she was one year my senior. Older and even more skinny. She rolled her cigarettes (like me) and hated gym class – I had managed to get a leave of absence (something concerning a weak spine), she just wouldn’t do what she didn’t like.`,
+        right: `In spring and in summer – and spring started March 21st, summer ended September 21st, the school was very strict on those things – our classes joined together for gymnastics on the grass field next to the school. The first couple of times we took on the role of referee, dragged around cones, or hung around the sand pit where our classmates did long jumps, taking down the meters and centimeters. After a couple of weeks we didn’t bother anymore and stayed in the school yard during gym hour instead. We rolled our fags, listened to music on our walkmen and talked boys. We dug each other to the point of love. We didn’t really care about the boys. But just like those boys I had a crush on, and who still sometimes visit me in my dreams, Anna has become my weak spot for all time.`
       }
     ]
   },
@@ -1010,24 +1468,60 @@ I can seek clarification without making rejection my starting assumption.`
 
   story21: {
     pages: [
-      {
-        left: `Competition can transform another person's achievement into evidence of inadequacy.
+      { leftTitle: "40: A Fictitious Smartphone Essay on Friendship",
+        left: `The friends don’t update along but are left behind. Update into obsolescence.
 
-Their success begins to feel like our failure.`,
+‘Sorry, drinks are calling.’
 
-        right: `Public recognition may encourage us to interpret opportunities through scarcity.
+`,
 
-But another person's path does not necessarily close our own.`
+        right: `Maybe there’s no difference. If a status is updated ‘in real life’, you can see it doing the same on the social networks: the meter starts to
+count, first a few are added, then handfuls, dozens, hundreds at once. In this violence of the masses the old friendships are rendered invisible, they will always succumb to those with greater status.
+
+This other sort of status update can just as well be regarded as a friend update. People need to be tagged in pictures, a little box
+circumscribing their faces. On Twitter: the reply, the favorite, the retweet. `
       },
 
       {
-        left: `Does their opportunity diminish my possibilities?
+        left: `(...)By the way, don’t expect this familiarity to be heartfelt, the first name treatment is automated, as we all know. So please, just automate
+your own smile as well if it doesn’t come naturally, and your good-spirited greeting too. And in case you don’t feel like it, don’t be
+surprised if you die alone, zero (0) friends, found rotting and foul-smelling in your dirty apartment after a week or two.
 
-What does this disappointment reveal about my desires?`,
+Isn’t that how friendship is threatened, rather than by an inflation in words? 
+`,
 
-        right: `Could I acknowledge envy without condemning myself?
+        right: `The first time I heard gossiping I must have been around seven years old. I was sitting in the municipal pool with two of my class mates. One said: ‘Kelly’s nails are so ugly, did you see?’ I was stupefied, I never could have thought you could do something like that with language. (Of course I didn’t think that, but I can’t describe it another way.) Saying something about someone who wasn’t there, and not just something like ‘I played with Kelly’ or ‘Kelly’s coming over’ or ‘Tomorrow’s Kelly’s birthday’ or – and this would’ve been close, but still factual – ‘Kelly till believes in Santa Claus’, no, not a statement that informs you of something, but a remark like a poke in your ribs, a remark that set things moving.`
+      },
+      {
+        left: ` Moving within me, because now I had to answer and not just like that, not just like ‘yeah I know’ or ‘you got a present?’ or even ‘ha ha, I don’t!’, no, something flushed through those words, something that I might as well call morality. Whatever I’d say, it would establish an alliance: for or against Kelly. And with that: for or against the gossiper. So I said nothing, but listened to my other classmate who answered: ‘Yeah, gross, her nails are so ugly.’
+`,
+        right:`Josh was my best friend. Evidently I was secretly in love with him. I didn’t dare tell him because my greatest fear was to get turned down.
+Would it have been different if there was texting, Facebook, WhatsApp? I think so. It’s so much easier to say what you think in 160 characters that might have been sent to the wrong person ‘by accident’.
+`
+      },
+      {
+        left: `At times my crush on Josh passed – quite often it did actually, because as a teenager I was in love with many people. I kept dreaming about him until years later, long after we didn’t meet up anymore. I dreamt everything turned out right.
 
-Another person's success does not determine my possibilities.`
+Then I ran into him. I was well on my way to forget him, so when I saw him I said, as if it hadn’t taken me half a dozen years to get there: ‘I used to be so much in love with you, I was convinced you were the love of my life.’ He said: ‘Same. Me too.’`,
+        right: `Here’s a slogan for friendship for you: ‘A woman and a men being lovers is a friendship-bomb.’
+
+I let the bomb explode in his face.
+In the end friendship isn’t a product, it’s destruction. A self-igniting friendship bomb. The crack in the seamless, happy, content, familiar, is
+where true friendship reveals itself, but then boom! it goes up in the air.
+
+I read about the terror of presence and think of the corny social network Hyves, where everything was covered in the vaseline filter of
+innocence: Ich bin dabei!`
+      },
+      {
+        left: `I’m absent. My chat function is turned off by default. My response time lies well over five seconds. I read everything, but the degree of my
+interactivity is unpredictable. I won’t let myself be pushed about.
+
+Now I hardly get any messages at all. Sometimes I take a tour of the networks, leaving a trace of hearts and smileys, so as to return to
+myself the glow of presence. It’s like I’m trying to make an energy saving bulb light up using a bike, I can see a shimmer of light in the
+distance, but my legs always get tired first.`,
+        right:`My phone sends me a notification: ‘Wer am meisten liebt, ist der Unterlegene und muss leiden.’
+
+      Translate.`
       }
     ]
   },
@@ -1039,24 +1533,47 @@ Another person's success does not determine my possibilities.`
 
   story22: {
     pages: [
-      {
-        left: `Endless possibilities can make every choice seem accompanied by loss.
+      {leftTitle: "SUBLIMINALITATIONS",
+        left: `The daydream is repetitive like a gif. Also, it is sublimation. It creates a parallel world in which you simultaneously live another life. Isn’t that a pretty way to ensure immortality? Sublimation means that the daydream strikes a balance between rationality and emotionality. There you have me: someone who rationalizes their emotions away into a daydream, always away, always repeating. Sublimation is my middle name.`,
 
-Even a choice we make freely can begin to feel wrong.`,
-
-        right: `Fear of missing out sometimes concerns the desire to remain included.
-
-We may want to be invited without wanting to participate.`
+        right: `The architecture of the dome instigates certain mechanisms of behavior: daydreaming, repetitive movements, humming the same song over and over. It is all self-contained. It never leaves the feedback loop of me talking to the ghost of you and onwards, backwards to me again. When the loop turns outwards, from the center of the dome to its edges, beyond the position of the camera, other mechanisms appear; tweaks, sweet little playful ways to go about things. Social steganography, the digital variation on Poe’s purloined letter. Teenagers who share YouTube videos with covert messages that others, parents or teachers, don’t understand. Me sharing book covers and photos of pages, quotes and blurbs`
       },
 
       {
-        left: `Did I actually want to attend?
+        left: `(I share them for you, not with you, as much as I would wish to do so). Instead of keeping a secret, the secret is hidden in plain sight, packed up in an update and posted for everyone to see. All in the hope that the other is able to decipher the message. Whether they can, is the uncertainty that comes with cover.
 
-Am I mourning the event or the possibility of inclusion?`,
+Not everyone understands the post, thank heavens, they’re not supposed to! Whether it’s a song, a poem, a witticism or a phrase, they don’t know that they don’t understand, that they miss out on something. `,
 
-        right: `Can contradictory feelings coexist?
+        right: `It’s always also just a song, poem, witticism or phrase. It’s encryption in public. Sure, this would count as an adaptation of behavior, but in a highly individual way. I like that this sharing has nothing to do with the accumulation of meaningful data about me. Nothing will be done with my highbrow literary references, let alone with the references whose meaning is hidden for everyone but me and, hopefully, him. You are the only one to understand.
+The form that captures such sublimation most significantly now is the subtweet. We need to talk about the subtweet. The subtweet is like a literary manifestation of sublimation on Twitter, where ‘literary’ is meant as: double-edged, ambiguous, complex.`
+      },
+      {
+        left: `A way of going public with a message that keeps its most important meaning hidden in plain sight. ‘Sub’ of course means multiple things: something is below the surface of used words or images or references, and it is there that the true meaning of what is being shared is to be found. You say something right before the all-seeing eye, but it’s a performance meant for the in-crowd, maybe even just solely for your private eye itself, for him. When it comes to the subtweet this hidden meaning is mostly negative, because, let’s be honest, the subtweet usually hits below the belt, is directed at someone who’s on the receiving end, someone who’s being set back. Someone is being set back publicly, but you can’t blame the one doing it because it all
+`,
+        
+        right:` happens under cover.But perhaps the subtweet isn’t only directed at someone who’s at the receiving end, the one who sent it might be on the receiving end just as well. I may want to be on the receiving end myself, on his receiving end. And to make that happen, to make myself available for his receiving end, I put him on my receiving end first. I talk to him without talking to him and pray that he hears what I say. I hope that he who’s on the receiving end of my subtweet cracks the code on first sight and knows that the message is for him.`
+      },
+      {
+        left:`The subtweet as an act of love. It can happen.
 
-I can want recognition without wanting participation.`
+The subtweet stands in a tradition of secrecy, of stealthy signs and meaningful glances and everything that has to do with seduction and desire, with daydreaming and flirting. It stands in a romantic tradition of one-way traffic that is not so much out to get an answer – although, sure, yes, please – but would give an arm just to be heard and understood, just to reach the intended receiver, all the while hiding in plain sight. Still, you are (I am) protected from the backlash of your (my) own actions.
+
+The subtweet, act of love, is a compliment.`,
+        right:`Repetition is the mark of both the lover-at-a-distance and of those who live in exile (both are me, not you). They (I) feed off of a sublimated emotional reliving of a past or hoped-for future that can have a physical manifestation, but mainly exists in the head as a mental phantasy, also known as the daydream. Did I say love-at-a-distance? If it is love, it is love for myself, which indeed travels a long distance, bouncing back and forth in the dome, traveling through other eyes before returning back to me, gazing at myself, pleased and pleasantly.
+        `
+      },
+      {
+        left:`Constant repetition might look like a drag, but it is what characterizes our concrete lives. Although that’s not the point. Repetition is also repetition of that which is given in a human life. You’re never a new person with a new life, you always start out or end up in a place that already exists, with something, in other words, that has to be repeated. `,
+        right:`And at the same time the repetition of a given is also the first step towards something new. Or well, not the first step – there’s never a first step – but through repetition minimal shifts can occur and precisely those shifts make change possible. Not every change happens with a leap, sometimes it’s rather a matter of repeating the same movements over and over again, without seeing how they change, minimally.
+
+I don’t know if I believe those words. The reflection that occurs through the eye, through the camera, that creates the distance to yourself which allows you to watch yourself as if you were an object –`
+      },
+      {
+        left:`in the end, an impossibility – may seem to be the first step towards something like self-realization, but the step immediately comes to a halt. It’s a step, so to speak, that never turns into a leap. Maybe we (I) don’t want it to. We start to notice possibilities unfolding themselves in the repeated gestures but we do not take action, since keeping possibilities open is sometimes more beautiful than having to deal with a possibility-come-real. It would in effect lose its quality of the possible, we would have traded in excitement for the boringness of reality.
+My personal, sublimated panopticon doesn’t cause fear or vertigo but rather excitement, maybe breathlessness, but only as long as it’s held out in the realm of the possible.`,
+        right:` The daydream or the phantasy that shows itself through actions performed for an imaginary camera is a way to hold on to the movement made in the direction of a leap, precisely because the one who’s watching is no god, and also not necessarily someone who befits you, but rather someone, just anyone who gives you a feeling of affirmation, who gives a fuck.
+
+I took distance, I glanced in the abyss, and there you have me, breathless and excited. The leap is yet to come (never to come); for now I move ever so little, quietly, and repetitively.`
       }
     ]
   },
@@ -1068,24 +1585,64 @@ I can want recognition without wanting participation.`
 
   story23: {
     pages: [
-      {
-        left: `Stories circulate beyond the moments they describe.
+      { leftTitle: "40: A Fictitious Smartphone Essay on Friendship",
+        left: `A friend is someone whom you want to treat as a friend, that’s about all one can say about it. Tautological definitions are a sign that nothing ever really changes and this one indeed sounds like it’s coming straight out of Aristotle. ‘Virtuous is what a virtuous person would do, given your situation.’ A friend is someone whom you treat as a friend.`,
 
-An event may become meaningful to us only after we encounter its traces.`,
-
-        right: `An event may become emotionally significant after encountering its digital traces.
-
-The story we imagine can affect us as strongly as the event itself.`
+        right: `Still, tautological definitions are in themselves good definitions. They function; they immediately conjure up what that might be, who that would be. And they can’t be reversed. A beneficial situation doesn’t turn someone into a virtuous person; someone who is friendly with you isn’t by definition a friend.
+        
+        The follow-up question must be: how do you know whether you want to treat someone as a friend? What does the friendly treatment convey? This expediently leads to the issue of the demarcation criterion, as is usually the case with ‘What?’-questions.`
       },
 
       {
-        left: `Why did learning afterwards feel different?
+        left: `The demarcation criterion I’ve used the most – although I must admit that the last time I needed it lies far away in the past, so far away
+that the corny joke comes back to me: ‘the last time I had sex the sax was still hot’ – anyway, this particular demarcation criterion was to be employed as follows. Imagine this sex/sax leads to conception, then what do you do? Very rarely have I thought: let it come, we can handle this; more often I thought: let’s get rid of it, we’ll survive. If panic flew through my chest, I knew well enough. Leave and never look back.`,
 
-Did I assume the invitation was intentionally withheld?`,
+        right: `Sex doesn’t necessarily lead to friendship. What is friendship’s demarcation criterion? I think it’s this. Imagine the doorbell rings in
+the middle of the night and the person who’s ringing needs you. What do you do? No – what do you think? You treat as a friend those who are allowed to ring your doorbell in the middle of the night.
 
-        right: `Could this be discussed instead of silently interpreted?
+If I try to reverse this scenario, I begin to doubt; whose doorbell would I dare to ring? The demarcation criterion isn’t reversible either.`
+      },
+      {
+        left: `What I don’t believe in is this: the number 150 that is supposed to be the natural maximum number of friends. This number is – no surprises there – based on ideas about prehistory and hunter-gatherers, and would apparently be applicable without any problem whatsoever to neighborhoods, schools, Facebook feeds, weddings.
 
-I can respond to uncertainty through dialogue.`
+How does it help me to know the size of the groups in which our forefathers moved across the steppes? I want to know how I can prevent
+loneliness from entering right now, entering me through the open window, through my phone, from the depths of my memory, prying from the piles of books and magazines around me.`,
+
+        right: `I’ve counted them. They amount to forty, rounded up. Of this forty there are five who I am sure would count me, if they counted. Of the other thirty-five there must be ten who would at least consider me.
+
+The rest I consider to be my collection of personal favorites. No one has to know who they are. On good days they are a bonus, on most days they provide me with the sadness of non-mutual indifference. I imagine that you get one friend every year and then one friend less every year. When you reach eighty, you die.
+`
+      },
+      {
+        left: `Slogans for friendship. Here’s one, for or against: 
+
+‘Two powerful men being friends is an inevitability. 
+
+Two powerful women being friends is a conspiracy.`,
+        right: `What this slogan writer doesn’t understand is that friendships are always a conspiracy, whether they are between men or between women. We swear loyalty to each other, with blood and spit and our pinkies hooked.
+Nothing is more delightful than to be part of a conspiracy. 
+
+As soon as you’re kicked out of the union you’ll know why. It will be like sitting in a room with noises drifting in from outside, but only hearing one side of the conversation: ‘Running a little late, don’t wait for me.’`
+      },
+      {
+        left: `It is said that women talk and men do stuff together. Whether this is true I don’t know. I have talked a lot with friends and girlfriends, but
+rarely without doing something at the same time. Usually drinking beer or eating, but still.
+
+Doing stuff, that means doing something which elongates time. A dinner has a certain duration and when you eat dinner together, you will have spent a part of the day together. Talking also takes time, but if there’s nothing to measure the time by except for the words that fall out of your mouths and disappear again immediately, nothing will ever solidify.
+`,
+        right: `I’ve always thought it was strange when grown-ups talk about ‘my best friend’. That was a thing in primary school; in some cases it was a tool for negotiating. In secondary school the best friend was elementary for survival. But continuing on with ‘best friend’ after twenty, twenty-five is sad somehow. Why? Am I perhaps just jealous because I wanted to be that person, am I disappointed because someone else turns out to be more important than me? Is there actually nothing I want more than for someone to point me out and say: ‘that one over there, that’s my best friend.’ Or is it because I don’t have a ‘best friend’ anymore myself since I’ve decided that ‘best friend’ is a childish, claiming, hurting, morally doubtful hierarchical title?`
+      },
+      {
+        left: `Is it because I’m reminded of my own best friends, that chain of ladymaids, those I never see again, whom I have shed like feathers, or with whom I have fallen out of grace myself without ever knowing why? Or is it truly because the epithet of ‘my best friend’ echoes the hit parade? The figure of ‘the best’ automatically casts a shadow behind itself on all the lesser ones, and I think that all people are equal. Except perhaps myIt is said that since Facebook the term ‘friend’ is subject to inflation. Another completely nonsensical belief based on nothing. Like anyone really thinks that a Facebook-friend is a friend, a friend according to the demarcation criterion, however you define that.
+`,
+        right: `It’s hubbub, just like the idea that 150 is the natural maximum to the amount of people that you can tolerate around you. ‘Friend’ is a word as strong as an oak, with roots going way back down to the middle ages. Just like the word ‘like’. It will survive a little thumb, really, those
+words don’t need our protection at all. Opening a Facebook or Twitter account might be seen as a life changing event, by the way. 
+        
+How many friends do you lose and how many do you gain? More than two, I reckon, plus and minus.`
+      },
+      {
+        left: `More than half my life ago I met Anna. I was one grade ahead of her, but she transferred from another level and stayed back for a year, so she was one year my senior. Older and even more skinny. She rolled her cigarettes (like me) and hated gym class – I had managed to get a leave of absence (something concerning a weak spine), she just wouldn’t do what she didn’t like.`,
+        right: `In spring and in summer – and spring started March 21st, summer ended September 21st, the school was very strict on those things – our classes joined together for gymnastics on the grass field next to the school. The first couple of times we took on the role of referee, dragged around cones, or hung around the sand pit where our classmates did long jumps, taking down the meters and centimeters. After a couple of weeks we didn’t bother anymore and stayed in the school yard during gym hour instead. We rolled our fags, listened to music on our walkmen and talked boys. We dug each other to the point of love. We didn’t really care about the boys. But just like those boys I had a crush on, and who still sometimes visit me in my dreams, Anna has become my weak spot for all time.`
       }
     ]
   },
@@ -1097,24 +1654,51 @@ I can respond to uncertainty through dialogue.`
 
   story24: {
     pages: [
-      {
-        left: `Visibility is not equivalent to care.
-
-Being noticed is different from being recognized or understood.`,
-
-        right: `Recognition involves more than exposure.
-
-The absence of attention does not necessarily describe the value of a person.`
+      {leftTitle: "SUBLIMINALITATIONS",
+        left: `Of course, you could call it the architecture of the panopticon – that metaphor that has turned out to be so trustworthy, dusted off for use in our times. Not anymore depicting a prison – although the panopticon-built prisons still exist – not so much a concrete object made out of stone and mortar that confines criminals or other unwanted and unneeded persons, subjecting them through architecture to the all-seeing, unseen eye of the guards, seen without seeing and therefore seeing themselves. Now the logic of the panopticon is the logic that pervades the camera whether it’s dash cams, police cams, CCTV cams or my own cams. Being seen by a guard makes you `,
+        right: `behave well, and being seen by camera will do just the same. Although there’s no consensus on whether it actually works like that, whether the ‘well’ in ‘behave well’ is justified. It sounds plausible and that’s enough for most of us. Being seen will change the way you behave, and maybe that’s all that can be said about it. Whether it’s for better or for worse, for authenticity or mauvaise foi, who knows.
+The thing with the panopticon of course is that you don’t know exactly who’s looking; all we can be sure of is that the ones watching are the ones in power. For the rest they remain abstract onlookers. It’s precisely because you don’t see the eye that you can’t really comprehend it or imagine it being there.
+        `
       },
 
       {
-        left: `What kind of recognition am I seeking?
+        left: `You behave differently, namely as a reaction to the way that you think is desired, your behavior is behavior informed by being seen. Which implies that how you behave under the eye diverges from the way you would want to behave if you had a choice. Sure, it’s for better or for worse, but it’s probably always for mauvaise foi.
+        `,
 
-Does silence necessarily mean indifference?`,
+        right: `The panopticon is an uneven institution. Everyone is watched over by not-everyone, by a small portion of the population. Nowadays it is said that online everyone watches along, but the panopticon implies that the majority adapts to a minority. In my own personal panopticon, my dome made of stardust, I reside alone and I know exactly who it is that is watching me. 
+Although I can never be sure that he’s watching at all. And by the way, no need to think he (that would be you) is unique, because it’s not always the same person looking, thankfully not, you’re neither god nor God. You’re someone who shows up suddenly and offers yourself to me as an eye, without necessarily being aware of it.
+`
+      },
+      {
+        left:`In general it may be hard to know who’s watching who in the panopticon. Not only in the sense of who resides in the tower, who’s behind the eye; the panopticon may not be good either in making palpable who’s on the receiving end, I mean, who’s in the cell. And that would be all of us. But as soon as we start talking about all of us, about the mass of us, that is when it stops being palpable. Everyone sits in his or her cell for a different reason, for committing some crime or another, and everyone cultivates their own regrets and dreams up some dream for the future.
+        `,
+        right:`My own personal panopticon is what I want to understand. And I also want to know why my being there doesn’t just lead to me behaving desirably and so in actuality, undesirably – because, yes, it does. My own personal panopticon also gives me a sense of well-being. It is very simple: all my daily tasks come off much more easily because I sense that there is someone watching along.`
+      },
+      {
+        left:`Question: The someone who’s watching – the onlooker looking at you (me) – is he watching in real time, like the police officers on service, the security guards who look at CCTV footage streamed live so as to be able to take action immediately when something happens, or even just like the procrastinator on YouTube? Is the footage watched here and now, not saved for very long but rather playing out like a parallel stream of the present, dissolving into nothingness immediately? Or are these images being recorded so as to be watched at a later moment by someone else?
+        `,
+        right:`So: am I stowed away in the past or propelled into the future? I’m confused, because being live streamed also means to disappear into history right away, never to be found again. Being recorded, at the same time, sounds exactly like the kind of thing that would make you into something meant for the archive, at once a thing from the past and a projection for the future. Futurology. I would say there is no record keeping in the live-streamed panopticon.Can the guarantee that someone watches along with you, right here right now, someone for whom you’re doing all this shit, still be seen as insurance for the future? On the one hand, he’s watching now, so it’s likely he will keep doing so. His memory of the past provides the context for the times to come. 
+`
+      },
+      {
+        left:`On the other hand, it is rather my own imaginary insurance; the conviction that there’s someone watching is nothing more than an insurance contracted with myself (another feedback loop) to ensure that all will be saved, that I’ll stay safe and not just disappear into a non-existing past through a continuous stream of now-moments.
 
-        right: `What would genuine attention look like?
+This performative insurance or insured performance is like a daydream that dwells on the past with hopes for tomorrow, like all daydreams. In the daydream the past evolves in a certain way – a repetitive and beautiful way. The performance for the camera is like a daydream acted out in reality, in real time.
+`,
+        right:`There’s so much talk about the need to be present in the here and now if you want to live life ‘fully’. I have my doubts. Can’t life also be ‘fully’ experienced when it’s a life lived for someone else, and perhaps especially so? A life lived in the certainty and in the feeling, in the felt certainty, that you’re seen and in that sense, that life is lived doubly? Like the daydream: when dreaming a daydream you’re awake, you are here and now, lying on the couch or sitting in the train or walking on the street, all the while being elsewhere, too. Such life is filled to the brim; it spills over.
+        `
+      },
+      {
+        left:`These aren’t the fretting, brooding, anxious and panicky thoughts going through your brain I’m talking about, but beautiful visions of somewhere else where you dwell because it gives you a good feeling, at least for as long as the daydream lasts. You fill yourself up, inhabit yourself to the edges of your body and your mind is focused on the best of all possible worlds. It is meditation without the mindfulness. It is following your thoughts around, your utopian hallucinations, rather than discarding them. The good feeling probably stops the moment you step out of the daydream and find yourself again there on the couch or the train, in the realization that it was nothing more than a daydream. There you are, and you realize that daydreaming`,
+        right:`isn’t really allowed nowadays, at your (my) age, that it is something that keeps you from what’s important, from efficiency, from work, from a sense of reality. All those protestant virtues.
+The eye, the camera, gives you a way to effectively daydream, to be there and at the same time dwell elsewhere. The elsewhere being with the person who watches you act. You are sharing his position. It’s one of the few instances where an inner separation between the self and the one watching the self actually makes you feel not insecure, shameful, poor, but good. Makes me feel good.  `
+      },
+      {
+        left:`Being too focused on the future is said to keep us from living in the present. Because if you’re longingly directed at the future, you don’t care anymore about how to live now, or how to change your present condition. It’s supposedly the same as being too focused on the past; it’s the reason why a traumatic experience keeps recurring, working its trauma on you again and again, barring the present from being really present and keeping the door shut on time to flow forward, towards different times. Both of the extra-presential modes tend to ignore that it’s the present that needs a change.
+        `,
+        right: `Nothing happens, except for the ever returning repetition of the past or the ever repeated vision of a better future, which all make it impossible for the present to bring about something new –.
 
-My existence is not dependent on being continuously noticed.`
+But does that really tell the whole story? Isn’t it so that daydreaming and fantasizing can also be about something else, something that might have happened in the past or is hoped for in the future, but which is something beautiful, something important? By willfully fantasizing and daydreaming about all these beautiful instances they are activated in the present, the act of daydreaming wakes them up in the present and you along with them.`
       }
     ]
   }
@@ -1195,7 +1779,20 @@ const INDEX_GROUPS = [
       ]
     }
   ];
+const usedIndexStories = new Set();
 
+INDEX_GROUPS.forEach(group => {
+  group.entries.forEach(entry => {
+    entry.stories = entry.stories.filter(storyIndex => {
+      if (usedIndexStories.has(storyIndex)) {
+        return false;
+      }
+
+      usedIndexStories.add(storyIndex);
+      return true;
+    });
+  });
+});
 let activeIndexGroup = "belonging";
 
 /* =====================================
@@ -1572,7 +2169,9 @@ function renderShadowIndex() {
   title.textContent = group.name;
   const count = document.createElement("span");
   count.className = "si-count";
-  count.textContent = group.entries.length + " quotes";
+  count.textContent =
+    group.entries.filter(entry => entry.stories.length > 0).length
+    + " quotes";
   heading.append(title, count);
 
   const intro = document.createElement("p");
@@ -1580,7 +2179,9 @@ function renderShadowIndex() {
   intro.textContent = group.introduction;
   list.append(heading, intro);
 
-  group.entries.forEach((entry, index) => {
+  group.entries
+  .filter(entry => entry.stories.length > 0)
+  .forEach((entry, index) => {
     const button = document.createElement("button");
     button.className = "si-entry";
     button.type = "button";
